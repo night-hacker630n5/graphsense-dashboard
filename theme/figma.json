@@ -63482,6 +63482,18 @@
                 "type": "COMPONENT",
                 "scrollBehavior": "SCROLLS",
                 "componentPropertyDefinitions": {
+                  "Time#2820:1": {
+                    "type": "TEXT",
+                    "defaultValue": "7:30:24"
+                  },
+                  "Date#2820:0": {
+                    "type": "TEXT",
+                    "defaultValue": "Jun 25, 2024"
+                  },
+                  "Timestamp#2820:2": {
+                    "type": "BOOLEAN",
+                    "defaultValue": true
+                  },
                   "Multiple in/outputs#2786:8": {
                     "type": "BOOLEAN",
                     "defaultValue": true
@@ -63493,6 +63505,176 @@
                 },
                 "blendMode": "PASS_THROUGH",
                 "children": [
+                  {
+                    "id": "2820:453",
+                    "name": "date",
+                    "type": "TEXT",
+                    "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "characters": "Date#2820:0",
+                      "visible": "Timestamp#2820:2"
+                    },
+                    "blendMode": "PASS_THROUGH",
+                    "absoluteBoundingBox": {
+                      "x": 2336,
+                      "y": 340,
+                      "width": 55,
+                      "height": 8
+                    },
+                    "absoluteRenderBounds": {
+                      "x": 2337.97216796875,
+                      "y": 340.513671875,
+                      "width": 51.08203125,
+                      "height": 7.76513671875
+                    },
+                    "constraints": {
+                      "vertical": "SCALE",
+                      "horizontal": "SCALE"
+                    },
+                    "relativeTransform": [
+                      [
+                        1,
+                        0,
+                        -17
+                      ],
+                      [
+                        0,
+                        1,
+                        22
+                      ]
+                    ],
+                    "size": {
+                      "x": 55,
+                      "y": 8
+                    },
+                    "fills": [
+                      {
+                        "opacity": 0.6600000262260437,
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0,
+                          "a": 1
+                        }
+                      }
+                    ],
+                    "fillGeometry": [],
+                    "strokes": [],
+                    "strokeWeight": 1,
+                    "strokeAlign": "OUTSIDE",
+                    "strokeGeometry": [],
+                    "effects": [],
+                    "characters": "Jun 25, 2024",
+                    "style": {
+                      "fontFamily": "Roboto",
+                      "fontPostScriptName": "RobotoRoman-Regular",
+                      "fontWeight": 400,
+                      "fontSize": 9,
+                      "textAlignHorizontal": "CENTER",
+                      "textAlignVertical": "TOP",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 8,
+                      "lineHeightPercent": 75.85185241699219,
+                      "lineHeightPercentFontSize": 88.88888549804688,
+                      "lineHeightUnit": "PIXELS"
+                    },
+                    "layoutVersion": 4,
+                    "characterStyleOverrides": [],
+                    "styleOverrideTable": {},
+                    "lineTypes": [
+                      "NONE"
+                    ],
+                    "lineIndentations": [
+                      0
+                    ]
+                  },
+                  {
+                    "id": "2820:523",
+                    "name": "time",
+                    "type": "TEXT",
+                    "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "characters": "Time#2820:1",
+                      "visible": "Timestamp#2820:2"
+                    },
+                    "blendMode": "PASS_THROUGH",
+                    "absoluteBoundingBox": {
+                      "x": 2341,
+                      "y": 350,
+                      "width": 47,
+                      "height": 7
+                    },
+                    "absoluteRenderBounds": {
+                      "x": 2350.0068359375,
+                      "y": 350.513671875,
+                      "width": 29.12255859375,
+                      "height": 6.57421875
+                    },
+                    "constraints": {
+                      "vertical": "SCALE",
+                      "horizontal": "SCALE"
+                    },
+                    "relativeTransform": [
+                      [
+                        1,
+                        0,
+                        -12
+                      ],
+                      [
+                        0,
+                        1,
+                        32
+                      ]
+                    ],
+                    "size": {
+                      "x": 47,
+                      "y": 7
+                    },
+                    "fills": [
+                      {
+                        "opacity": 0.6600000262260437,
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0,
+                          "a": 1
+                        }
+                      }
+                    ],
+                    "fillGeometry": [],
+                    "strokes": [],
+                    "strokeWeight": 1,
+                    "strokeAlign": "OUTSIDE",
+                    "strokeGeometry": [],
+                    "effects": [],
+                    "characters": "7:30:24",
+                    "style": {
+                      "fontFamily": "Roboto",
+                      "fontPostScriptName": "RobotoRoman-Regular",
+                      "fontWeight": 400,
+                      "fontSize": 9,
+                      "textAlignHorizontal": "CENTER",
+                      "textAlignVertical": "TOP",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 8,
+                      "lineHeightPercent": 75.85185241699219,
+                      "lineHeightPercentFontSize": 88.88888549804688,
+                      "lineHeightUnit": "PIXELS"
+                    },
+                    "layoutVersion": 4,
+                    "characterStyleOverrides": [],
+                    "styleOverrideTable": {},
+                    "lineTypes": [
+                      "NONE"
+                    ],
+                    "lineIndentations": [
+                      0
+                    ]
+                  },
                   {
                     "id": "2786:571",
                     "name": "highlight ellipse",
@@ -63990,10 +64172,10 @@
                   "height": 20
                 },
                 "absoluteRenderBounds": {
-                  "x": 2353,
+                  "x": 2337.97216796875,
                   "y": 318,
-                  "width": 20,
-                  "height": 20
+                  "width": 51.08203125,
+                  "height": 39.087890625
                 },
                 "constraints": {
                   "vertical": "TOP",
@@ -111438,9 +111620,9 @@
     }
   },
   "name": "Iknaio team library",
-  "lastModified": "2024-07-12T17:30:36Z",
-  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/41d66270-cfd0-471d-9d6b-0f002dde1541?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCTXMUGCGK%2F20240714%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240714T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=ce3b2d591271284fb9d72d65a7311f651a4e77edca9f677d7dc882ff22412a27",
-  "version": "6205726073",
+  "lastModified": "2024-07-15T09:46:15Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/e4735bd3-4221-4e1a-939a-d83a172a2f9a?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWC5VVLVWLU%2F20240714%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240714T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=a425971ac40fad69b3295ff7549113725fde4329f074a4ce48bfed35786ecea7",
+  "version": "6216163297",
   "role": "viewer",
   "editorType": "figma",
   "linkAccess": "inherit"
