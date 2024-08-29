@@ -47701,7 +47701,7 @@
                             ]
                           },
                           {
-                            "id": "I3134:3093;2987:706",
+                            "id": "I3134:3093;3205:1135",
                             "overriddenFields": [
                               "inheritFillStyleId"
                             ]
@@ -47719,9 +47719,9 @@
                                 "blendMode": "NORMAL",
                                 "type": "SOLID",
                                 "color": {
-                                  "r": 0.20000000298023224,
-                                  "g": 0.20000000298023224,
-                                  "b": 0.20000000298023224,
+                                  "r": 0.47058823704719543,
+                                  "g": 0.5647059082984924,
+                                  "b": 0.6117647290229797,
                                   "a": 1
                                 }
                               }
@@ -47740,7 +47740,7 @@
                             "strokeAlign": "CENTER",
                             "strokeGeometry": [],
                             "styles": {
-                              "fill": "2337:3"
+                              "fill": "2455:530"
                             },
                             "absoluteBoundingBox": {
                               "x": 5101,
@@ -118987,9 +118987,9 @@
                                 "blendMode": "NORMAL",
                                 "type": "SOLID",
                                 "color": {
-                                  "r": 0.20000000298023224,
-                                  "g": 0.20000000298023224,
-                                  "b": 0.20000000298023224,
+                                  "r": 0.47058823704719543,
+                                  "g": 0.5647059082984924,
+                                  "b": 0.6117647290229797,
                                   "a": 1
                                 }
                               }
@@ -119008,7 +119008,7 @@
                             "strokeAlign": "CENTER",
                             "strokeGeometry": [],
                             "styles": {
-                              "fill": "2337:3"
+                              "fill": "2455:530"
                             },
                             "absoluteBoundingBox": {
                               "x": 10521,
@@ -131603,9 +131603,9 @@
                                 "blendMode": "NORMAL",
                                 "type": "SOLID",
                                 "color": {
-                                  "r": 0.20000000298023224,
-                                  "g": 0.20000000298023224,
-                                  "b": 0.20000000298023224,
+                                  "r": 0.47058823704719543,
+                                  "g": 0.5647059082984924,
+                                  "b": 0.6117647290229797,
                                   "a": 1
                                 }
                               }
@@ -131624,7 +131624,7 @@
                             "strokeAlign": "CENTER",
                             "strokeGeometry": [],
                             "styles": {
-                              "fill": "2337:3"
+                              "fill": "2455:530"
                             },
                             "absoluteBoundingBox": {
                               "x": 10521,
@@ -217337,8 +217337,8 @@
     }
   },
   "name": "Iknaio team library",
-  "lastModified": "2024-08-29T13:55:24Z",
-  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/0a14f43f-5295-4461-888b-99681bdbfec9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCVSZCBJ2W%2F20240829%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240829T000000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=b867becfe213f01ff3b1b846a6d8ca27e85e40cbc63cd57496896aaa3961125e",
+  "lastModified": "2024-08-29T13:58:05Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/8ef85367-9493-4971-ab7f-5600c47aa27c?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCVSZCBJ2W%2F20240829%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240829T000000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=693066c8d10ebbbbbcb33534ae89ae933c415e5019247c72246b764fae1d90ca",
   "version": "6524629483",
   "role": "viewer",
   "editorType": "figma",
