@@ -47775,6 +47775,68 @@
                               "y": 15.999998092651367
                             },
                             "effects": []
+                          },
+                          {
+                            "id": "I3134:3093;3205:1356",
+                            "name": "Vector 23",
+                            "type": "VECTOR",
+                            "scrollBehavior": "SCROLLS",
+                            "blendMode": "PASS_THROUGH",
+                            "fills": [
+                              {
+                                "blendMode": "NORMAL",
+                                "type": "SOLID",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1,
+                                  "a": 1
+                                }
+                              }
+                            ],
+                            "fillGeometry": [
+                              {
+                                "path": "M10 0L0 0L1 10.5L9 10.5L10 0Z",
+                                "windingRule": "NONZERO"
+                              }
+                            ],
+                            "strokes": [],
+                            "strokeWeight": 1,
+                            "strokeAlign": "CENTER",
+                            "strokeGeometry": [],
+                            "absoluteBoundingBox": {
+                              "x": 5103.5,
+                              "y": 725.75,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "absoluteRenderBounds": {
+                              "x": 5103.5,
+                              "y": 725.75,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "constraints": {
+                              "vertical": "SCALE",
+                              "horizontal": "SCALE"
+                            },
+                            "relativeTransform": [
+                              [
+                                1,
+                                0,
+                                7.5
+                              ],
+                              [
+                                0,
+                                1,
+                                8
+                              ]
+                            ],
+                            "size": {
+                              "x": 10,
+                              "y": 10.5
+                            },
+                            "effects": []
                           }
                         ],
                         "blendMode": "PASS_THROUGH",
@@ -71956,6 +72018,68 @@
                     "size": {
                       "x": 14.999996185302734,
                       "y": 15.999998092651367
+                    },
+                    "effects": []
+                  },
+                  {
+                    "id": "3205:1356",
+                    "name": "Vector 23",
+                    "type": "VECTOR",
+                    "scrollBehavior": "SCROLLS",
+                    "blendMode": "PASS_THROUGH",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 1
+                        }
+                      }
+                    ],
+                    "fillGeometry": [
+                      {
+                        "path": "M10 0L0 0L1 10.5L9 10.5L10 0Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
+                    "strokes": [],
+                    "strokeWeight": 1,
+                    "strokeAlign": "CENTER",
+                    "strokeGeometry": [],
+                    "absoluteBoundingBox": {
+                      "x": -1215.5,
+                      "y": 348,
+                      "width": 10,
+                      "height": 10.5
+                    },
+                    "absoluteRenderBounds": {
+                      "x": -1215.5,
+                      "y": 348,
+                      "width": 10,
+                      "height": 10.5
+                    },
+                    "constraints": {
+                      "vertical": "SCALE",
+                      "horizontal": "SCALE"
+                    },
+                    "relativeTransform": [
+                      [
+                        1,
+                        0,
+                        7.5
+                      ],
+                      [
+                        0,
+                        1,
+                        8
+                      ]
+                    ],
+                    "size": {
+                      "x": 10,
+                      "y": 10.5
                     },
                     "effects": []
                   }
@@ -118919,6 +119043,68 @@
                               "y": 15.999998092651367
                             },
                             "effects": []
+                          },
+                          {
+                            "id": "I3158:3282;3134:3093;3205:1356",
+                            "name": "Vector 23",
+                            "type": "VECTOR",
+                            "scrollBehavior": "SCROLLS",
+                            "blendMode": "PASS_THROUGH",
+                            "fills": [
+                              {
+                                "blendMode": "NORMAL",
+                                "type": "SOLID",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1,
+                                  "a": 1
+                                }
+                              }
+                            ],
+                            "fillGeometry": [
+                              {
+                                "path": "M10 0L0 0L1 10.5L9 10.5L10 0Z",
+                                "windingRule": "NONZERO"
+                              }
+                            ],
+                            "strokes": [],
+                            "strokeWeight": 1,
+                            "strokeAlign": "CENTER",
+                            "strokeGeometry": [],
+                            "absoluteBoundingBox": {
+                              "x": 10523.5,
+                              "y": 358,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "absoluteRenderBounds": {
+                              "x": 10523.5,
+                              "y": 358,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "constraints": {
+                              "vertical": "SCALE",
+                              "horizontal": "SCALE"
+                            },
+                            "relativeTransform": [
+                              [
+                                1,
+                                0,
+                                7.5
+                              ],
+                              [
+                                0,
+                                1,
+                                8
+                              ]
+                            ],
+                            "size": {
+                              "x": 10,
+                              "y": 10.5
+                            },
+                            "effects": []
                           }
                         ],
                         "blendMode": "PASS_THROUGH",
@@ -131471,6 +131657,68 @@
                             "size": {
                               "x": 14.999996185302734,
                               "y": 15.999998092651367
+                            },
+                            "effects": []
+                          },
+                          {
+                            "id": "I3200:3728;3134:3093;3205:1356",
+                            "name": "Vector 23",
+                            "type": "VECTOR",
+                            "scrollBehavior": "SCROLLS",
+                            "blendMode": "PASS_THROUGH",
+                            "fills": [
+                              {
+                                "blendMode": "NORMAL",
+                                "type": "SOLID",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1,
+                                  "a": 1
+                                }
+                              }
+                            ],
+                            "fillGeometry": [
+                              {
+                                "path": "M10 0L0 0L1 10.5L9 10.5L10 0Z",
+                                "windingRule": "NONZERO"
+                              }
+                            ],
+                            "strokes": [],
+                            "strokeWeight": 1,
+                            "strokeAlign": "CENTER",
+                            "strokeGeometry": [],
+                            "absoluteBoundingBox": {
+                              "x": 10523.5,
+                              "y": 1517,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "absoluteRenderBounds": {
+                              "x": 10523.5,
+                              "y": 1517,
+                              "width": 10,
+                              "height": 10.5
+                            },
+                            "constraints": {
+                              "vertical": "SCALE",
+                              "horizontal": "SCALE"
+                            },
+                            "relativeTransform": [
+                              [
+                                1,
+                                0,
+                                7.5
+                              ],
+                              [
+                                0,
+                                1,
+                                8
+                              ]
+                            ],
+                            "size": {
+                              "x": 10,
+                              "y": 10.5
                             },
                             "effects": []
                           }
@@ -217089,9 +217337,9 @@
     }
   },
   "name": "Iknaio team library",
-  "lastModified": "2024-08-29T10:41:34Z",
-  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/8157e450-e7f8-468d-a835-2d2e7f7166b8?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCVSZCBJ2W%2F20240829%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240829T000000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=00b3ac9a4763ccebfc8d583c4da395c896dda990fe760acf9e61950f1931f36c",
-  "version": "6522972424",
+  "lastModified": "2024-08-29T13:55:24Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/0a14f43f-5295-4461-888b-99681bdbfec9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCVSZCBJ2W%2F20240829%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240829T000000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=b867becfe213f01ff3b1b846a6d8ca27e85e40cbc63cd57496896aaa3961125e",
+  "version": "6524629483",
   "role": "viewer",
   "editorType": "figma",
   "linkAccess": "inherit"
