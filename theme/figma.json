@@ -13715,19 +13715,19 @@
                               "text",
                               "inheritTextStyleId",
                               "lineIndentations",
+                              "lineTypes",
                               "inheritFillStyleId",
                               "openTypeFlags",
                               "characterStyleOverrides",
                               "letterSpacing",
                               "styleOverrideTable",
-                              "characters",
                               "fills",
                               "italic",
+                              "characters",
                               "textAutoResize",
                               "fontPostScriptName",
                               "fontWeight",
-                              "fontFamily",
-                              "lineTypes"
+                              "fontFamily"
                             ]
                           },
                           {
@@ -14597,29 +14597,29 @@
                               "text",
                               "inheritTextStyleId",
                               "lineIndentations",
+                              "lineTypes",
                               "inheritFillStyleId",
                               "openTypeFlags",
                               "characterStyleOverrides",
                               "letterSpacing",
                               "styleOverrideTable",
-                              "characters",
                               "fills",
                               "italic",
+                              "characters",
                               "textAutoResize",
                               "fontPostScriptName",
                               "fontWeight",
-                              "fontFamily",
-                              "lineTypes"
+                              "fontFamily"
                             ]
                           },
                           {
                             "id": "2935:1022",
                             "overriddenFields": [
+                              "primaryAxisAlignItems",
+                              "name",
                               "primaryAxisSizingMode",
                               "height",
-                              "width",
-                              "primaryAxisAlignItems",
-                              "name"
+                              "width"
                             ]
                           }
                         ],
@@ -16040,23 +16040,23 @@
                 "type": "COMPONENT",
                 "scrollBehavior": "SCROLLS",
                 "componentPropertyDefinitions": {
-                  "tag info visible#3194:0": {
-                    "type": "BOOLEAN",
-                    "defaultValue": true
-                  },
-                  "header instance#2944:0": {
+                  "header instance#3263:4": {
                     "type": "INSTANCE_SWAP",
                     "defaultValue": "2935:1029",
                     "preferredValues": [
                       {
                         "type": "COMPONENT",
-                        "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
+                        "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
                       },
                       {
                         "type": "COMPONENT",
-                        "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
+                        "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
                       }
                     ]
+                  },
+                  "tag info visible#3194:0": {
+                    "type": "BOOLEAN",
+                    "defaultValue": true
                   }
                 },
                 "children": [
@@ -16066,7 +16066,7 @@
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
                     "componentPropertyReferences": {
-                      "mainComponent": "header instance#2944:0"
+                      "mainComponent": "header instance#3263:4"
                     },
                     "componentId": "2935:1029",
                     "componentProperties": {
@@ -16919,16 +16919,40 @@
                     },
                     "componentId": "2685:1116",
                     "componentProperties": {
-                      "Exchange tag visible#2685:7": {
+                      "actor visible#2685:7": {
                         "value": true,
                         "type": "BOOLEAN"
                       },
-                      "Other tag visible#2685:8": {
+                      "tags visible#2685:8": {
                         "value": true,
                         "type": "BOOLEAN"
                       }
                     },
                     "overrides": [
+                      {
+                        "id": "I2685:1122;2685:1110;2685:1018",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2685:1122;2685:1105;2685:1018",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2685:1122;2685:1110;2685:1017",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2685:1122;2685:1105",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
                       {
                         "id": "I2685:1122;2685:1110",
                         "overriddenFields": [
@@ -16936,7 +16960,7 @@
                         ]
                       },
                       {
-                        "id": "I2685:1122;2685:1105",
+                        "id": "I2685:1122;2685:1105;2685:1017",
                         "overriddenFields": [
                           "name"
                         ]
@@ -16952,11 +16976,11 @@
                     "children": [
                       {
                         "id": "I2685:1122;2685:1105",
-                        "name": "actor label",
+                        "name": "actor",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "visible": "Exchange tag visible#2685:7"
+                          "visible": "actor visible#2685:7"
                         },
                         "componentId": "2685:1020",
                         "componentProperties": {
@@ -16986,6 +17010,18 @@
                         },
                         "overrides": [
                           {
+                            "id": "I2685:1122;2685:1105;2685:1018",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2685:1122;2685:1105;2685:1017",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
                             "id": "I2685:1122;2685:1105",
                             "overriddenFields": [
                               "name"
@@ -16995,14 +17031,21 @@
                         "children": [
                           {
                             "id": "I2685:1122;2685:1105;2685:1017",
-                            "name": "Icons/Binance large",
+                            "name": "icon",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
                               "mainComponent": "Icon instance#2685:3"
                             },
                             "componentId": "2565:1563",
-                            "overrides": [],
+                            "overrides": [
+                              {
+                                "id": "I2685:1122;2685:1105;2685:1017",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              }
+                            ],
                             "children": [
                               {
                                 "id": "I2685:1122;2685:1105;2685:1017;2987:772",
@@ -17147,7 +17190,7 @@
                           },
                           {
                             "id": "I2685:1122;2685:1105;2685:1018",
-                            "name": "Exchange label",
+                            "name": "label",
                             "type": "TEXT",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
@@ -17297,11 +17340,11 @@
                       },
                       {
                         "id": "I2685:1122;2685:1110",
-                        "name": "tags label",
+                        "name": "tags",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "visible": "Other tag visible#2685:8"
+                          "visible": "tags visible#2685:8"
                         },
                         "componentId": "2685:1020",
                         "componentProperties": {
@@ -17331,6 +17374,18 @@
                         },
                         "overrides": [
                           {
+                            "id": "I2685:1122;2685:1110;2685:1018",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2685:1122;2685:1110;2685:1017",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
                             "id": "I2685:1122;2685:1110",
                             "overriddenFields": [
                               "name"
@@ -17340,14 +17395,21 @@
                         "children": [
                           {
                             "id": "I2685:1122;2685:1110;2685:1017",
-                            "name": "Icons/Tag large",
+                            "name": "icon",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
                               "mainComponent": "Icon instance#2685:3"
                             },
                             "componentId": "2527:664",
-                            "overrides": [],
+                            "overrides": [
+                              {
+                                "id": "I2685:1122;2685:1110;2685:1017",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              }
+                            ],
                             "children": [
                               {
                                 "id": "I2685:1122;2685:1110;2685:1017;2987:874",
@@ -17494,7 +17556,7 @@
                           },
                           {
                             "id": "I2685:1122;2685:1110;2685:1018",
-                            "name": "Exchange label",
+                            "name": "label",
                             "type": "TEXT",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
@@ -19360,7 +19422,7 @@
                 "type": "COMPONENT",
                 "scrollBehavior": "SCROLLS",
                 "componentPropertyDefinitions": {
-                  "Icon instance#3008:11": {
+                  "chevron instance#3008:11": {
                     "type": "INSTANCE_SWAP",
                     "defaultValue": "3008:858",
                     "preferredValues": [
@@ -19382,7 +19444,7 @@
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
                     "componentPropertyReferences": {
-                      "mainComponent": "Icon instance#3008:11"
+                      "mainComponent": "chevron instance#3008:11"
                     },
                     "componentId": "3008:858",
                     "overrides": [],
@@ -20594,7 +20656,19 @@
                     }
                   }
                 ],
-                "strokes": [],
+                "strokes": [
+                  {
+                    "opacity": 0.05999999865889549,
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0,
+                      "g": 0,
+                      "b": 0,
+                      "a": 1
+                    }
+                  }
+                ],
                 "strokeWeight": 1,
                 "individualStrokeWeights": {
                   "top": 1,
@@ -20625,7 +20699,12 @@
                     "windingRule": "NONZERO"
                   }
                 ],
-                "strokeGeometry": [],
+                "strokeGeometry": [
+                  {
+                    "path": "M0 1L357.694 1L357.694 -1L0 -1L0 1Z",
+                    "windingRule": "NONZERO"
+                  }
+                ],
                 "absoluteBoundingBox": {
                   "x": 4128,
                   "y": 2031,
@@ -20633,10 +20712,10 @@
                   "height": 51.49897384643555
                 },
                 "absoluteRenderBounds": {
-                  "x": 4125,
-                  "y": 2029,
-                  "width": 363.6943359375,
-                  "height": 57.4990234375
+                  "x": 4128,
+                  "y": 2031,
+                  "width": 357.6943359375,
+                  "height": 51.4990234375
                 },
                 "constraints": {
                   "vertical": "SCALE",
@@ -20660,28 +20739,7 @@
                 },
                 "layoutSizingHorizontal": "FIXED",
                 "layoutSizingVertical": "FIXED",
-                "effects": [
-                  {
-                    "type": "DROP_SHADOW",
-                    "visible": true,
-                    "color": {
-                      "r": 0.6901960968971252,
-                      "g": 0.7450980544090271,
-                      "b": 0.772549033164978,
-                      "a": 1
-                    },
-                    "blendMode": "NORMAL",
-                    "offset": {
-                      "x": 0,
-                      "y": 1
-                    },
-                    "radius": 3,
-                    "showShadowBehindNode": false
-                  }
-                ],
-                "styles": {
-                  "effect": "2529:746"
-                }
+                "effects": []
               },
               {
                 "id": "3205:1264",
@@ -21789,8 +21847,8 @@
                             "id": "I2996:822;2996:806",
                             "overriddenFields": [
                               "layoutAlign",
-                              "name",
-                              "layoutGrow"
+                              "layoutGrow",
+                              "name"
                             ]
                           },
                           {
@@ -21829,8 +21887,8 @@
                                 "id": "I2996:822;2996:806",
                                 "overriddenFields": [
                                   "layoutAlign",
-                                  "name",
-                                  "layoutGrow"
+                                  "layoutGrow",
+                                  "name"
                                 ]
                               }
                             ],
@@ -22436,8 +22494,8 @@
                             "id": "I2996:823;2996:806",
                             "overriddenFields": [
                               "layoutAlign",
-                              "name",
-                              "layoutGrow"
+                              "layoutGrow",
+                              "name"
                             ]
                           },
                           {
@@ -22475,8 +22533,8 @@
                                 "id": "I2996:823;2996:806",
                                 "overriddenFields": [
                                   "layoutAlign",
-                                  "name",
-                                  "layoutGrow"
+                                  "layoutGrow",
+                                  "name"
                                 ]
                               }
                             ],
@@ -23082,8 +23140,8 @@
                             "id": "I2996:834;2996:806",
                             "overriddenFields": [
                               "layoutAlign",
-                              "name",
-                              "layoutGrow"
+                              "layoutGrow",
+                              "name"
                             ]
                           },
                           {
@@ -23121,8 +23179,8 @@
                                 "id": "I2996:834;2996:806",
                                 "overriddenFields": [
                                   "layoutAlign",
-                                  "name",
-                                  "layoutGrow"
+                                  "layoutGrow",
+                                  "name"
                                 ]
                               }
                             ],
@@ -25320,16 +25378,35 @@
                 "name": "Side panel component",
                 "type": "COMPONENT",
                 "scrollBehavior": "SCROLLS",
+                "componentPropertyDefinitions": {
+                  "details instance#3263:2": {
+                    "type": "INSTANCE_SWAP",
+                    "defaultValue": "2996:842",
+                    "preferredValues": []
+                  },
+                  "table instance#3263:1": {
+                    "type": "INSTANCE_SWAP",
+                    "defaultValue": "3008:886",
+                    "preferredValues": []
+                  },
+                  "tabs visible#3261:0": {
+                    "type": "BOOLEAN",
+                    "defaultValue": true
+                  }
+                },
                 "children": [
                   {
                     "id": "2994:651",
                     "name": "Side panel/tabs",
                     "type": "FRAME",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "visible": "tabs visible#3261:0"
+                    },
                     "children": [
                       {
                         "id": "2994:647",
-                        "name": "Side panel/tabs",
+                        "name": "left tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:632",
@@ -25349,7 +25426,14 @@
                             "boundVariables": {}
                           }
                         },
-                        "overrides": [],
+                        "overrides": [
+                          {
+                            "id": "2994:647",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          }
+                        ],
                         "children": [
                           {
                             "id": "I2994:647;2985:1052",
@@ -25552,14 +25636,14 @@
                           "y": 36
                         },
                         "layoutAlign": "INHERIT",
-                        "layoutGrow": 0,
-                        "layoutSizingHorizontal": "FIXED",
+                        "layoutGrow": 1,
+                        "layoutSizingHorizontal": "FILL",
                         "layoutSizingVertical": "FIXED",
                         "effects": []
                       },
                       {
                         "id": "2994:649",
-                        "name": "Side panel/tabs",
+                        "name": "right tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:643",
@@ -25579,7 +25663,14 @@
                             "boundVariables": {}
                           }
                         },
-                        "overrides": [],
+                        "overrides": [
+                          {
+                            "id": "2994:649",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          }
+                        ],
                         "children": [
                           {
                             "id": "I2994:649;2994:644",
@@ -25856,23 +25947,23 @@
                     "scrollBehavior": "SCROLLS",
                     "componentId": "2685:1124",
                     "componentProperties": {
-                      "header instance#2944:0": {
+                      "tag info visible#3194:0": {
+                        "value": true,
+                        "type": "BOOLEAN"
+                      },
+                      "header instance#3263:4": {
                         "value": "2935:1029",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
                           {
                             "type": "COMPONENT",
-                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
+                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
                           },
                           {
                             "type": "COMPONENT",
-                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
+                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
                           }
                         ]
-                      },
-                      "tag info visible#3194:0": {
-                        "value": true,
-                        "type": "BOOLEAN"
                       }
                     },
                     "overrides": [
@@ -25884,10 +25975,39 @@
                         ]
                       },
                       {
-                        "id": "I2994:652;2944:509",
+                        "id": "I2994:652;2685:1122;2685:1110",
                         "overriddenFields": [
-                          "height",
-                          "width"
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2994:652;2685:1122;2685:1105",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2994:652;2685:1122;2685:1110;2685:1017",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2994:652;2685:1122;2685:1105;2685:1018",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2994:652;2685:1122;2685:1105;2685:1017",
+                        "overriddenFields": [
+                          "name"
+                        ]
+                      },
+                      {
+                        "id": "I2994:652;2685:1122;2685:1110;2685:1018",
+                        "overriddenFields": [
+                          "name"
                         ]
                       }
                     ],
@@ -25898,7 +26018,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "header instance#2944:0"
+                          "mainComponent": "header instance#3263:4"
                         },
                         "componentId": "2935:1029",
                         "componentProperties": {
@@ -25912,15 +26032,7 @@
                             "type": "TEXT"
                           }
                         },
-                        "overrides": [
-                          {
-                            "id": "I2994:652;2944:509",
-                            "overriddenFields": [
-                              "height",
-                              "width"
-                            ]
-                          }
-                        ],
+                        "overrides": [],
                         "children": [
                           {
                             "id": "I2994:652;2944:509;2935:1018",
@@ -26751,24 +26863,61 @@
                         },
                         "componentId": "2685:1116",
                         "componentProperties": {
-                          "Exchange tag visible#2685:7": {
+                          "actor visible#2685:7": {
                             "value": true,
                             "type": "BOOLEAN"
                           },
-                          "Other tag visible#2685:8": {
+                          "tags visible#2685:8": {
                             "value": true,
                             "type": "BOOLEAN"
                           }
                         },
-                        "overrides": [],
+                        "overrides": [
+                          {
+                            "id": "I2994:652;2685:1122;2685:1110",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2994:652;2685:1122;2685:1105",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2994:652;2685:1122;2685:1110;2685:1017",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2994:652;2685:1122;2685:1105;2685:1018",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2994:652;2685:1122;2685:1105;2685:1017",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          },
+                          {
+                            "id": "I2994:652;2685:1122;2685:1110;2685:1018",
+                            "overriddenFields": [
+                              "name"
+                            ]
+                          }
+                        ],
                         "children": [
                           {
                             "id": "I2994:652;2685:1122;2685:1105",
-                            "name": "actor label",
+                            "name": "actor",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Exchange tag visible#2685:7"
+                              "visible": "actor visible#2685:7"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -26796,18 +26945,44 @@
                                 "boundVariables": {}
                               }
                             },
-                            "overrides": [],
+                            "overrides": [
+                              {
+                                "id": "I2994:652;2685:1122;2685:1105;2685:1018",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              },
+                              {
+                                "id": "I2994:652;2685:1122;2685:1105;2685:1017",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              },
+                              {
+                                "id": "I2994:652;2685:1122;2685:1105",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              }
+                            ],
                             "children": [
                               {
                                 "id": "I2994:652;2685:1122;2685:1105;2685:1017",
-                                "name": "Icons/Binance large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
                                   "mainComponent": "Icon instance#2685:3"
                                 },
                                 "componentId": "2565:1563",
-                                "overrides": [],
+                                "overrides": [
+                                  {
+                                    "id": "I2994:652;2685:1122;2685:1105;2685:1017",
+                                    "overriddenFields": [
+                                      "name"
+                                    ]
+                                  }
+                                ],
                                 "children": [
                                   {
                                     "id": "I2994:652;2685:1122;2685:1105;2685:1017;2987:772",
@@ -26952,7 +27127,7 @@
                               },
                               {
                                 "id": "I2994:652;2685:1122;2685:1105;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -27102,11 +27277,11 @@
                           },
                           {
                             "id": "I2994:652;2685:1122;2685:1110",
-                            "name": "tags label",
+                            "name": "tags",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Other tag visible#2685:8"
+                              "visible": "tags visible#2685:8"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -27134,18 +27309,44 @@
                                 "boundVariables": {}
                               }
                             },
-                            "overrides": [],
+                            "overrides": [
+                              {
+                                "id": "I2994:652;2685:1122;2685:1110",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              },
+                              {
+                                "id": "I2994:652;2685:1122;2685:1110;2685:1017",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              },
+                              {
+                                "id": "I2994:652;2685:1122;2685:1110;2685:1018",
+                                "overriddenFields": [
+                                  "name"
+                                ]
+                              }
+                            ],
                             "children": [
                               {
                                 "id": "I2994:652;2685:1122;2685:1110;2685:1017",
-                                "name": "Icons/Tag large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
                                   "mainComponent": "Icon instance#2685:3"
                                 },
                                 "componentId": "2527:664",
-                                "overrides": [],
+                                "overrides": [
+                                  {
+                                    "id": "I2994:652;2685:1122;2685:1110;2685:1017",
+                                    "overriddenFields": [
+                                      "name"
+                                    ]
+                                  }
+                                ],
                                 "children": [
                                   {
                                     "id": "I2994:652;2685:1122;2685:1110;2685:1017;2987:874",
@@ -27292,7 +27493,7 @@
                               },
                               {
                                 "id": "I2994:652;2685:1122;2685:1110;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -27756,6 +27957,9 @@
                     "name": "Side Panel/details",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "details instance#3263:2"
+                    },
                     "componentId": "2996:842",
                     "overrides": [],
                     "children": [
@@ -30990,9 +31194,12 @@
                     "name": "Side panel/list/header ",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "table instance#3263:1"
+                    },
                     "componentId": "3008:886",
                     "componentProperties": {
-                      "Icon instance#3008:11": {
+                      "chevron instance#3008:11": {
                         "value": "3008:858",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
@@ -31011,11 +31218,8 @@
                       {
                         "id": "3008:887",
                         "overriddenFields": [
-                          "strokes",
                           "height",
-                          "width",
-                          "individualStrokeWeights",
-                          "strokeWeight"
+                          "width"
                         ]
                       }
                     ],
@@ -31026,7 +31230,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "Icon instance#3008:11"
+                          "mainComponent": "chevron instance#3008:11"
                         },
                         "componentId": "3008:858",
                         "overrides": [],
@@ -31064,13 +31268,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4122.7705078125,
-                              "y": 677.4540405273438,
+                              "y": 679.2035522460938,
                               "width": 6.4562506675720215,
                               "height": 9.99687385559082
                             },
                             "absoluteRenderBounds": {
                               "x": 4122.7705078125,
-                              "y": 677.4540405273438,
+                              "y": 679.2035522460938,
                               "width": 6.4560546875,
                               "height": 9.99688720703125
                             },
@@ -31138,13 +31342,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 4114,
-                          "y": 670.224365234375,
+                          "y": 671.973876953125,
                           "width": 24,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 4114,
-                          "y": 670.224365234375,
+                          "y": 671.973876953125,
                           "width": 24,
                           "height": 24
                         },
@@ -31161,7 +31365,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -31228,13 +31432,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4147,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 87,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4147.3203125,
-                              "y": 675.435302734375,
+                              "y": 677.184814453125,
                               "width": 85.625,
                               "height": 11.9453125
                             },
@@ -31316,13 +31520,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4238,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 7,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4238.8984375,
-                              "y": 681.458740234375,
+                              "y": 683.208251953125,
                               "width": 4.4140625,
                               "height": 1.765625
                             },
@@ -31407,13 +31611,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4249,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4249.5546875,
-                              "y": 675.685302734375,
+                              "y": 677.434814453125,
                               "width": 26.5654296875,
                               "height": 11.6953125
                             },
@@ -31495,13 +31699,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4281,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4281.9765625,
-                              "y": 674.583740234375,
+                              "y": 676.333251953125,
                               "width": 4.3046875,
                               "height": 16.203125
                             },
@@ -31602,13 +31806,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 4290.33349609375,
-                                  "y": 675.8910522460938,
+                                  "y": 677.6405639648438,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 4291,
-                                  "y": 675.8910522460938,
+                                  "y": 677.6405639648438,
                                   "width": 4,
                                   "height": 12.66668701171875
                                 },
@@ -31681,13 +31885,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4291,
-                              "y": 674.224365234375,
+                              "y": 675.973876953125,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 4291,
-                              "y": 674.224365234375,
+                              "y": 675.973876953125,
                               "width": 4,
                               "height": 16
                             },
@@ -31745,13 +31949,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4299,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4300.3125,
-                              "y": 675.685302734375,
+                              "y": 677.434814453125,
                               "width": 25.8076171875,
                               "height": 11.6953125
                             },
@@ -31852,13 +32056,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 4330.33349609375,
-                                  "y": 675.8910522460938,
+                                  "y": 677.6405639648438,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 4331,
-                                  "y": 675.8910522460938,
+                                  "y": 677.6405639648438,
                                   "width": 4,
                                   "height": 12.66668701171875
                                 },
@@ -31931,13 +32135,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4331,
-                              "y": 674.224365234375,
+                              "y": 675.973876953125,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 4331,
-                              "y": 674.224365234375,
+                              "y": 675.973876953125,
                               "width": 4,
                               "height": 16
                             },
@@ -31995,13 +32199,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4339,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4340.3125,
-                              "y": 675.693115234375,
+                              "y": 677.442626953125,
                               "width": 25.7998046875,
                               "height": 11.6875
                             },
@@ -32083,13 +32287,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 4371,
-                              "y": 670.224365234375,
+                              "y": 671.973876953125,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 4371.3125,
-                              "y": 674.583740234375,
+                              "y": 676.333251953125,
                               "width": 4.4296875,
                               "height": 16.203125
                             },
@@ -32175,13 +32379,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 4142,
-                          "y": 670.224365234375,
+                          "y": 671.973876953125,
                           "width": 240,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 4142,
-                          "y": 670.224365234375,
+                          "y": 671.973876953125,
                           "width": 240,
                           "height": 24
                         },
@@ -32198,7 +32402,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -32238,7 +32442,19 @@
                         }
                       }
                     ],
-                    "strokes": [],
+                    "strokes": [
+                      {
+                        "opacity": 0.05999999865889549,
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0,
+                          "a": 1
+                        }
+                      }
+                    ],
                     "strokeWeight": 1,
                     "individualStrokeWeights": {
                       "top": 1,
@@ -32265,22 +32481,27 @@
                     "layoutWrap": "NO_WRAP",
                     "fillGeometry": [
                       {
-                        "path": "M0 0L353 0L353 48L0 48L0 0Z",
+                        "path": "M0 0L353 0L353 51.499L0 51.499L0 0Z",
                         "windingRule": "NONZERO"
                       }
                     ],
-                    "strokeGeometry": [],
+                    "strokeGeometry": [
+                      {
+                        "path": "M0 1L353 1L353 -1L0 -1L0 1Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
                     "absoluteBoundingBox": {
                       "x": 4106,
                       "y": 658.224365234375,
                       "width": 353,
-                      "height": 48
+                      "height": 51.49897384643555
                     },
                     "absoluteRenderBounds": {
                       "x": 4106,
-                      "y": 656.224365234375,
+                      "y": 658.224365234375,
                       "width": 353,
-                      "height": 50
+                      "height": 51.49896240234375
                     },
                     "constraints": {
                       "vertical": "TOP",
@@ -32300,34 +32521,13 @@
                     ],
                     "size": {
                       "x": 353,
-                      "y": 48
+                      "y": 51.49897384643555
                     },
                     "layoutAlign": "STRETCH",
                     "layoutGrow": 0,
                     "layoutSizingHorizontal": "FILL",
                     "layoutSizingVertical": "FIXED",
-                    "effects": [
-                      {
-                        "type": "DROP_SHADOW",
-                        "visible": true,
-                        "color": {
-                          "r": 0.6901960968971252,
-                          "g": 0.7450980544090271,
-                          "b": 0.772549033164978,
-                          "a": 1
-                        },
-                        "blendMode": "NORMAL",
-                        "offset": {
-                          "x": 0,
-                          "y": 1
-                        },
-                        "radius": 3,
-                        "showShadowBehindNode": false
-                      }
-                    ],
-                    "styles": {
-                      "effect": "2529:746"
-                    }
+                    "effects": []
                   }
                 ],
                 "blendMode": "PASS_THROUGH",
@@ -32350,7 +32550,7 @@
                 "layoutWrap": "NO_WRAP",
                 "fillGeometry": [
                   {
-                    "path": "M0 2.00001C0 0.895437 0.895431 0 2 0L351 0C352.105 0 353 0.895431 353 2L353 419C353 420.105 352.105 421 351 421L2 421C0.895429 421 0 420.105 0 419L0 2.00001Z",
+                    "path": "M0 2.00001C0 0.895436 0.895431 0 2 0L351 0C352.105 0 353 0.89543 353 2L353 422.499C353 423.604 352.105 424.499 351 424.499L2 424.499C0.895429 424.499 0 423.604 0 422.499L0 2.00001Z",
                     "windingRule": "NONZERO"
                   }
                 ],
@@ -32359,13 +32559,13 @@
                   "x": 4106,
                   "y": 285.224365234375,
                   "width": 353,
-                  "height": 421
+                  "height": 424.49896240234375
                 },
                 "absoluteRenderBounds": {
-                  "x": 4102,
+                  "x": 4103,
                   "y": 283.224365234375,
-                  "width": 361,
-                  "height": 430
+                  "width": 359,
+                  "height": 430.49896240234375
                 },
                 "constraints": {
                   "vertical": "TOP",
@@ -32385,7 +32585,7 @@
                 ],
                 "size": {
                   "x": 353,
-                  "y": 421
+                  "y": 424.49896240234375
                 },
                 "layoutSizingHorizontal": "FIXED",
                 "layoutSizingVertical": "HUG",
@@ -32397,34 +32597,20 @@
                       "r": 0.6901960968971252,
                       "g": 0.7450980544090271,
                       "b": 0.772549033164978,
-                      "a": 0.800000011920929
+                      "a": 1
                     },
                     "blendMode": "NORMAL",
                     "offset": {
                       "x": 0,
-                      "y": 3
+                      "y": 1
                     },
-                    "radius": 4,
-                    "showShadowBehindNode": false
-                  },
-                  {
-                    "type": "DROP_SHADOW",
-                    "visible": true,
-                    "color": {
-                      "r": 0,
-                      "g": 0,
-                      "b": 0,
-                      "a": 0.11999999731779099
-                    },
-                    "blendMode": "NORMAL",
-                    "offset": {
-                      "x": 0,
-                      "y": 0
-                    },
-                    "radius": 2,
+                    "radius": 3,
                     "showShadowBehindNode": false
                   }
-                ]
+                ],
+                "styles": {
+                  "effect": "2529:746"
+                }
               },
               {
                 "id": "3186:1276",
@@ -32694,9 +32880,9 @@
                         "id": "3186:1265",
                         "overriddenFields": [
                           "counterAxisSizingMode",
-                          "primaryAxisSizingMode",
                           "height",
-                          "width"
+                          "width",
+                          "primaryAxisSizingMode"
                         ]
                       },
                       {
@@ -32709,14 +32895,14 @@
                           "fontPostScriptName",
                           "lineHeightPercent",
                           "lineHeightPx",
-                          "fontWeight",
-                          "lineHeightUnit",
-                          "fontFamily",
                           "effects",
                           "inheritTextStyleId",
                           "text",
+                          "letterSpacing",
+                          "fontFamily",
+                          "lineHeightUnit",
                           "italic",
-                          "letterSpacing"
+                          "fontWeight"
                         ]
                       }
                     ],
@@ -34473,11 +34659,11 @@
             "type": "COMPONENT",
             "scrollBehavior": "SCROLLS",
             "componentPropertyDefinitions": {
-              "Other tag visible#2685:8": {
+              "tags visible#2685:8": {
                 "type": "BOOLEAN",
                 "defaultValue": true
               },
-              "Exchange tag visible#2685:7": {
+              "actor visible#2685:7": {
                 "type": "BOOLEAN",
                 "defaultValue": true
               }
@@ -34489,7 +34675,7 @@
                 "type": "INSTANCE",
                 "scrollBehavior": "SCROLLS",
                 "componentPropertyReferences": {
-                  "visible": "Exchange tag visible#2685:7"
+                  "visible": "actor visible#2685:7"
                 },
                 "componentId": "2685:1020",
                 "componentProperties": {
@@ -34854,7 +35040,7 @@
                 "type": "INSTANCE",
                 "scrollBehavior": "SCROLLS",
                 "componentPropertyReferences": {
-                  "visible": "Other tag visible#2685:8"
+                  "visible": "tags visible#2685:8"
                 },
                 "componentId": "2685:1020",
                 "componentProperties": {
@@ -60883,11 +61069,11 @@
                     "id": "I2515:212;2515:162",
                     "overriddenFields": [
                       "topLeftRadius",
+                      "bottomRightRadius",
+                      "inheritFillStyleId",
+                      "topRightRadius",
                       "bottomLeftRadius",
                       "opacity",
-                      "bottomRightRadius",
-                      "topRightRadius",
-                      "inheritFillStyleId",
                       "strokes"
                     ]
                   },
@@ -64970,11 +65156,11 @@
                     "id": "I2515:239;2515:162",
                     "overriddenFields": [
                       "topLeftRadius",
+                      "bottomRightRadius",
+                      "inheritFillStyleId",
+                      "topRightRadius",
                       "bottomLeftRadius",
                       "opacity",
-                      "bottomRightRadius",
-                      "topRightRadius",
-                      "inheritFillStyleId",
                       "strokes"
                     ]
                   },
@@ -87427,11 +87613,11 @@
                     "id": "I2515:305;2515:162",
                     "overriddenFields": [
                       "topLeftRadius",
+                      "bottomRightRadius",
+                      "inheritFillStyleId",
+                      "topRightRadius",
                       "bottomLeftRadius",
                       "opacity",
-                      "bottomRightRadius",
-                      "topRightRadius",
-                      "inheritFillStyleId",
                       "strokes"
                     ]
                   },
@@ -94468,6 +94654,22 @@
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
                     "componentId": "3009:923",
+                    "componentProperties": {
+                      "tabs visible#3261:0": {
+                        "value": true,
+                        "type": "BOOLEAN"
+                      },
+                      "table instance#3263:1": {
+                        "value": "3008:886",
+                        "type": "INSTANCE_SWAP",
+                        "preferredValues": []
+                      },
+                      "details instance#3263:2": {
+                        "value": "2996:842",
+                        "type": "INSTANCE_SWAP",
+                        "preferredValues": []
+                      }
+                    },
                     "overrides": [
                       {
                         "id": "I3009:1079;2994:652",
@@ -94489,10 +94691,13 @@
                         "name": "Side panel/tabs",
                         "type": "FRAME",
                         "scrollBehavior": "SCROLLS",
+                        "componentPropertyReferences": {
+                          "visible": "tabs visible#3261:0"
+                        },
                         "children": [
                           {
                             "id": "I3009:1079;2994:647",
-                            "name": "Side panel/tabs",
+                            "name": "left tab",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentId": "2994:632",
@@ -94715,14 +94920,14 @@
                               "y": 36
                             },
                             "layoutAlign": "INHERIT",
-                            "layoutGrow": 0,
-                            "layoutSizingHorizontal": "FIXED",
+                            "layoutGrow": 1,
+                            "layoutSizingHorizontal": "FILL",
                             "layoutSizingVertical": "FIXED",
                             "effects": []
                           },
                           {
                             "id": "I3009:1079;2994:649",
-                            "name": "Side panel/tabs",
+                            "name": "right tab",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentId": "2994:643",
@@ -95019,23 +95224,23 @@
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2685:1124",
                         "componentProperties": {
-                          "header instance#2944:0": {
+                          "tag info visible#3194:0": {
+                            "value": true,
+                            "type": "BOOLEAN"
+                          },
+                          "header instance#3263:4": {
                             "value": "2935:1029",
                             "type": "INSTANCE_SWAP",
                             "preferredValues": [
                               {
                                 "type": "COMPONENT",
-                                "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
+                                "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
                               },
                               {
                                 "type": "COMPONENT",
-                                "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
+                                "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
                               }
                             ]
-                          },
-                          "tag info visible#3194:0": {
-                            "value": true,
-                            "type": "BOOLEAN"
                           }
                         },
                         "overrides": [
@@ -95053,7 +95258,7 @@
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "mainComponent": "header instance#2944:0"
+                              "mainComponent": "header instance#3263:4"
                             },
                             "componentId": "2935:1029",
                             "componentProperties": {
@@ -95898,11 +96103,11 @@
                             },
                             "componentId": "2685:1116",
                             "componentProperties": {
-                              "Exchange tag visible#2685:7": {
+                              "actor visible#2685:7": {
                                 "value": true,
                                 "type": "BOOLEAN"
                               },
-                              "Other tag visible#2685:8": {
+                              "tags visible#2685:8": {
                                 "value": true,
                                 "type": "BOOLEAN"
                               }
@@ -95911,11 +96116,11 @@
                             "children": [
                               {
                                 "id": "I3009:1079;2994:652;2685:1122;2685:1105",
-                                "name": "actor label",
+                                "name": "actor",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
-                                  "visible": "Exchange tag visible#2685:7"
+                                  "visible": "actor visible#2685:7"
                                 },
                                 "componentId": "2685:1020",
                                 "componentProperties": {
@@ -95947,7 +96152,7 @@
                                 "children": [
                                   {
                                     "id": "I3009:1079;2994:652;2685:1122;2685:1105;2685:1017",
-                                    "name": "Icons/Binance large",
+                                    "name": "icon",
                                     "type": "INSTANCE",
                                     "scrollBehavior": "SCROLLS",
                                     "componentPropertyReferences": {
@@ -96099,7 +96304,7 @@
                                   },
                                   {
                                     "id": "I3009:1079;2994:652;2685:1122;2685:1105;2685:1018",
-                                    "name": "Exchange label",
+                                    "name": "label",
                                     "type": "TEXT",
                                     "scrollBehavior": "SCROLLS",
                                     "componentPropertyReferences": {
@@ -96249,11 +96454,11 @@
                               },
                               {
                                 "id": "I3009:1079;2994:652;2685:1122;2685:1110",
-                                "name": "tags label",
+                                "name": "tags",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
-                                  "visible": "Other tag visible#2685:8"
+                                  "visible": "tags visible#2685:8"
                                 },
                                 "componentId": "2685:1020",
                                 "componentProperties": {
@@ -96285,7 +96490,7 @@
                                 "children": [
                                   {
                                     "id": "I3009:1079;2994:652;2685:1122;2685:1110;2685:1017",
-                                    "name": "Icons/Tag large",
+                                    "name": "icon",
                                     "type": "INSTANCE",
                                     "scrollBehavior": "SCROLLS",
                                     "componentPropertyReferences": {
@@ -96439,7 +96644,7 @@
                                   },
                                   {
                                     "id": "I3009:1079;2994:652;2685:1122;2685:1110;2685:1018",
-                                    "name": "Exchange label",
+                                    "name": "label",
                                     "type": "TEXT",
                                     "scrollBehavior": "SCROLLS",
                                     "componentPropertyReferences": {
@@ -96903,6 +97108,9 @@
                         "name": "Side Panel/details",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
+                        "componentPropertyReferences": {
+                          "mainComponent": "details instance#3263:2"
+                        },
                         "componentId": "2996:842",
                         "overrides": [],
                         "children": [
@@ -100137,9 +100345,12 @@
                         "name": "Side panel/list/header ",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
+                        "componentPropertyReferences": {
+                          "mainComponent": "table instance#3263:1"
+                        },
                         "componentId": "3008:886",
                         "componentProperties": {
-                          "Icon instance#3008:11": {
+                          "chevron instance#3008:11": {
                             "value": "3008:858",
                             "type": "INSTANCE_SWAP",
                             "preferredValues": [
@@ -100162,7 +100373,7 @@
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "mainComponent": "Icon instance#3008:11"
+                              "mainComponent": "chevron instance#3008:11"
                             },
                             "componentId": "3008:858",
                             "overrides": [],
@@ -100200,13 +100411,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9115.2705078125,
-                                  "y": 788.2296752929688,
+                                  "y": 789.9791870117188,
                                   "width": 6.4562506675720215,
                                   "height": 9.99687385559082
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9115.2705078125,
-                                  "y": 788.2296752929688,
+                                  "y": 789.9791870117188,
                                   "width": 6.4560546875,
                                   "height": 9.99688720703125
                                 },
@@ -100274,13 +100485,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 9106.5,
-                              "y": 781,
+                              "y": 782.74951171875,
                               "width": 24,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 9106.5,
-                              "y": 781,
+                              "y": 782.74951171875,
                               "width": 24,
                               "height": 24
                             },
@@ -100297,7 +100508,7 @@
                               [
                                 0,
                                 1,
-                                12
+                                13.749486923217773
                               ]
                             ],
                             "size": {
@@ -100364,13 +100575,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9139.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 87,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9139.8203125,
-                                  "y": 786.2109375,
+                                  "y": 787.96044921875,
                                   "width": 85.625,
                                   "height": 11.9453125
                                 },
@@ -100452,13 +100663,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9230.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 7,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9231.3984375,
-                                  "y": 792.234375,
+                                  "y": 793.98388671875,
                                   "width": 4.4140625,
                                   "height": 1.765625
                                 },
@@ -100543,13 +100754,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9241.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 28,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9242.0546875,
-                                  "y": 786.4609375,
+                                  "y": 788.21044921875,
                                   "width": 26.5654296875,
                                   "height": 11.6953125
                                 },
@@ -100631,13 +100842,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9273.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 6,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9274.4765625,
-                                  "y": 785.359375,
+                                  "y": 787.10888671875,
                                   "width": 4.3046875,
                                   "height": 16.203125
                                 },
@@ -100738,13 +100949,13 @@
                                     },
                                     "absoluteBoundingBox": {
                                       "x": 9282.8330078125,
-                                      "y": 786.6666870117188,
+                                      "y": 788.4161987304688,
                                       "width": 5.333333492279053,
                                       "height": 12.666666984558105
                                     },
                                     "absoluteRenderBounds": {
                                       "x": 9283.5,
-                                      "y": 786.6666870117188,
+                                      "y": 788.4161987304688,
                                       "width": 4,
                                       "height": 12.66668701171875
                                     },
@@ -100817,13 +101028,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9283.5,
-                                  "y": 785,
+                                  "y": 786.74951171875,
                                   "width": 4,
                                   "height": 16
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9283.5,
-                                  "y": 785,
+                                  "y": 786.74951171875,
                                   "width": 4,
                                   "height": 16
                                 },
@@ -100881,13 +101092,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9291.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 28,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9292.8125,
-                                  "y": 786.4609375,
+                                  "y": 788.21044921875,
                                   "width": 25.8076171875,
                                   "height": 11.6953125
                                 },
@@ -100988,13 +101199,13 @@
                                     },
                                     "absoluteBoundingBox": {
                                       "x": 9322.8330078125,
-                                      "y": 786.6666870117188,
+                                      "y": 788.4161987304688,
                                       "width": 5.333333492279053,
                                       "height": 12.666666984558105
                                     },
                                     "absoluteRenderBounds": {
                                       "x": 9323.5,
-                                      "y": 786.6666870117188,
+                                      "y": 788.4161987304688,
                                       "width": 4,
                                       "height": 12.66668701171875
                                     },
@@ -101067,13 +101278,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9323.5,
-                                  "y": 785,
+                                  "y": 786.74951171875,
                                   "width": 4,
                                   "height": 16
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9323.5,
-                                  "y": 785,
+                                  "y": 786.74951171875,
                                   "width": 4,
                                   "height": 16
                                 },
@@ -101131,13 +101342,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9331.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 28,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9332.8125,
-                                  "y": 786.46875,
+                                  "y": 788.21826171875,
                                   "width": 25.7998046875,
                                   "height": 11.6875
                                 },
@@ -101219,13 +101430,13 @@
                                 "strokeGeometry": [],
                                 "absoluteBoundingBox": {
                                   "x": 9363.5,
-                                  "y": 781,
+                                  "y": 782.74951171875,
                                   "width": 6,
                                   "height": 24
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 9363.8125,
-                                  "y": 785.359375,
+                                  "y": 787.10888671875,
                                   "width": 4.4296875,
                                   "height": 16.203125
                                 },
@@ -101311,13 +101522,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 9134.5,
-                              "y": 781,
+                              "y": 782.74951171875,
                               "width": 240,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 9134.5,
-                              "y": 781,
+                              "y": 782.74951171875,
                               "width": 240,
                               "height": 24
                             },
@@ -101334,7 +101545,7 @@
                               [
                                 0,
                                 1,
-                                12
+                                13.749486923217773
                               ]
                             ],
                             "size": {
@@ -101374,7 +101585,19 @@
                             }
                           }
                         ],
-                        "strokes": [],
+                        "strokes": [
+                          {
+                            "opacity": 0.05999999865889549,
+                            "blendMode": "NORMAL",
+                            "type": "SOLID",
+                            "color": {
+                              "r": 0,
+                              "g": 0,
+                              "b": 0,
+                              "a": 1
+                            }
+                          }
+                        ],
                         "strokeWeight": 1,
                         "individualStrokeWeights": {
                           "top": 1,
@@ -101401,22 +101624,27 @@
                         "layoutWrap": "NO_WRAP",
                         "fillGeometry": [
                           {
-                            "path": "M0 0L353 0L353 48L0 48L0 0Z",
+                            "path": "M0 0L353 0L353 51.499L0 51.499L0 0Z",
                             "windingRule": "NONZERO"
                           }
                         ],
-                        "strokeGeometry": [],
+                        "strokeGeometry": [
+                          {
+                            "path": "M0 1L353 1L353 -1L0 -1L0 1Z",
+                            "windingRule": "NONZERO"
+                          }
+                        ],
                         "absoluteBoundingBox": {
                           "x": 9098.5,
                           "y": 769,
                           "width": 353,
-                          "height": 48
+                          "height": 51.49897384643555
                         },
                         "absoluteRenderBounds": {
                           "x": 9098.5,
-                          "y": 767,
+                          "y": 769,
                           "width": 353,
-                          "height": 50
+                          "height": 51.49896240234375
                         },
                         "constraints": {
                           "vertical": "TOP",
@@ -101436,34 +101664,13 @@
                         ],
                         "size": {
                           "x": 353,
-                          "y": 48
+                          "y": 51.49897384643555
                         },
                         "layoutAlign": "STRETCH",
                         "layoutGrow": 0,
                         "layoutSizingHorizontal": "FILL",
                         "layoutSizingVertical": "FIXED",
-                        "effects": [
-                          {
-                            "type": "DROP_SHADOW",
-                            "visible": true,
-                            "color": {
-                              "r": 0.6901960968971252,
-                              "g": 0.7450980544090271,
-                              "b": 0.772549033164978,
-                              "a": 1
-                            },
-                            "blendMode": "NORMAL",
-                            "offset": {
-                              "x": 0,
-                              "y": 1
-                            },
-                            "radius": 3,
-                            "showShadowBehindNode": false
-                          }
-                        ],
-                        "styles": {
-                          "effect": "2529:746"
-                        }
+                        "effects": []
                       }
                     ],
                     "blendMode": "PASS_THROUGH",
@@ -101486,7 +101693,7 @@
                     "layoutWrap": "NO_WRAP",
                     "fillGeometry": [
                       {
-                        "path": "M0 2.00001C0 0.895437 0.895431 0 2 0L351 0C352.105 0 353 0.895431 353 2L353 419C353 420.105 352.105 421 351 421L2 421C0.895429 421 0 420.105 0 419L0 2.00001Z",
+                        "path": "M0 2.00001C0 0.895436 0.895431 0 2 0L351 0C352.105 0 353 0.89543 353 2L353 422.499C353 423.604 352.105 424.499 351 424.499L2 424.499C0.895429 424.499 0 423.604 0 422.499L0 2.00001Z",
                         "windingRule": "NONZERO"
                       }
                     ],
@@ -101495,13 +101702,13 @@
                       "x": 9098.5,
                       "y": 396,
                       "width": 353,
-                      "height": 421
+                      "height": 424.49896240234375
                     },
                     "absoluteRenderBounds": {
-                      "x": 9094.5,
+                      "x": 9095.5,
                       "y": 394,
-                      "width": 361,
-                      "height": 430
+                      "width": 359,
+                      "height": 430.49896240234375
                     },
                     "constraints": {
                       "vertical": "TOP",
@@ -101521,7 +101728,7 @@
                     ],
                     "size": {
                       "x": 353,
-                      "y": 421
+                      "y": 424.49896240234375
                     },
                     "layoutSizingHorizontal": "FIXED",
                     "layoutSizingVertical": "HUG",
@@ -101533,34 +101740,20 @@
                           "r": 0.6901960968971252,
                           "g": 0.7450980544090271,
                           "b": 0.772549033164978,
-                          "a": 0.800000011920929
+                          "a": 1
                         },
                         "blendMode": "NORMAL",
                         "offset": {
                           "x": 0,
-                          "y": 3
+                          "y": 1
                         },
-                        "radius": 4,
-                        "showShadowBehindNode": false
-                      },
-                      {
-                        "type": "DROP_SHADOW",
-                        "visible": true,
-                        "color": {
-                          "r": 0,
-                          "g": 0,
-                          "b": 0,
-                          "a": 0.11999999731779099
-                        },
-                        "blendMode": "NORMAL",
-                        "offset": {
-                          "x": 0,
-                          "y": 0
-                        },
-                        "radius": 2,
+                        "radius": 3,
                         "showShadowBehindNode": false
                       }
-                    ]
+                    ],
+                    "styles": {
+                      "effect": "2529:746"
+                    }
                   },
                   {
                     "id": "3015:1147",
@@ -101606,10 +101799,10 @@
                       {
                         "id": "3015:1147",
                         "overriddenFields": [
+                          "name",
                           "primaryAxisSizingMode",
                           "height",
-                          "width",
-                          "name"
+                          "width"
                         ]
                       }
                     ],
@@ -102043,10 +102236,10 @@
                       {
                         "id": "3015:1151",
                         "overriddenFields": [
+                          "name",
                           "primaryAxisSizingMode",
                           "height",
-                          "width",
-                          "name"
+                          "width"
                         ]
                       },
                       {
@@ -112010,6 +112203,22 @@
                 "type": "INSTANCE",
                 "scrollBehavior": "SCROLLS",
                 "componentId": "3009:923",
+                "componentProperties": {
+                  "tabs visible#3261:0": {
+                    "value": true,
+                    "type": "BOOLEAN"
+                  },
+                  "table instance#3263:1": {
+                    "value": "3008:886",
+                    "type": "INSTANCE_SWAP",
+                    "preferredValues": []
+                  },
+                  "details instance#3263:2": {
+                    "value": "2996:842",
+                    "type": "INSTANCE_SWAP",
+                    "preferredValues": []
+                  }
+                },
                 "overrides": [
                   {
                     "id": "I3134:2940;2994:652",
@@ -112031,10 +112240,13 @@
                     "name": "Side panel/tabs",
                     "type": "FRAME",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "visible": "tabs visible#3261:0"
+                    },
                     "children": [
                       {
                         "id": "I3134:2940;2994:647",
-                        "name": "Side panel/tabs",
+                        "name": "left tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:632",
@@ -112257,14 +112469,14 @@
                           "y": 36
                         },
                         "layoutAlign": "INHERIT",
-                        "layoutGrow": 0,
-                        "layoutSizingHorizontal": "FIXED",
+                        "layoutGrow": 1,
+                        "layoutSizingHorizontal": "FILL",
                         "layoutSizingVertical": "FIXED",
                         "effects": []
                       },
                       {
                         "id": "I3134:2940;2994:649",
-                        "name": "Side panel/tabs",
+                        "name": "right tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:643",
@@ -112561,17 +112773,17 @@
                     "scrollBehavior": "SCROLLS",
                     "componentId": "2685:1124",
                     "componentProperties": {
-                      "header instance#2944:0": {
+                      "header instance#3263:4": {
                         "value": "2935:1029",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
                           {
                             "type": "COMPONENT",
-                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
+                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
                           },
                           {
                             "type": "COMPONENT",
-                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
+                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
                           }
                         ]
                       },
@@ -112595,7 +112807,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "header instance#2944:0"
+                          "mainComponent": "header instance#3263:4"
                         },
                         "componentId": "2935:1029",
                         "componentProperties": {
@@ -113440,11 +113652,11 @@
                         },
                         "componentId": "2685:1116",
                         "componentProperties": {
-                          "Exchange tag visible#2685:7": {
+                          "actor visible#2685:7": {
                             "value": true,
                             "type": "BOOLEAN"
                           },
-                          "Other tag visible#2685:8": {
+                          "tags visible#2685:8": {
                             "value": true,
                             "type": "BOOLEAN"
                           }
@@ -113453,11 +113665,11 @@
                         "children": [
                           {
                             "id": "I3134:2940;2994:652;2685:1122;2685:1105",
-                            "name": "actor label",
+                            "name": "actor",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Exchange tag visible#2685:7"
+                              "visible": "actor visible#2685:7"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -113489,7 +113701,7 @@
                             "children": [
                               {
                                 "id": "I3134:2940;2994:652;2685:1122;2685:1105;2685:1017",
-                                "name": "Icons/Binance large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -113641,7 +113853,7 @@
                               },
                               {
                                 "id": "I3134:2940;2994:652;2685:1122;2685:1105;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -113791,11 +114003,11 @@
                           },
                           {
                             "id": "I3134:2940;2994:652;2685:1122;2685:1110",
-                            "name": "tags label",
+                            "name": "tags",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Other tag visible#2685:8"
+                              "visible": "tags visible#2685:8"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -113827,7 +114039,7 @@
                             "children": [
                               {
                                 "id": "I3134:2940;2994:652;2685:1122;2685:1110;2685:1017",
-                                "name": "Icons/Tag large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -113981,7 +114193,7 @@
                               },
                               {
                                 "id": "I3134:2940;2994:652;2685:1122;2685:1110;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -114445,6 +114657,9 @@
                     "name": "Side Panel/details",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "details instance#3263:2"
+                    },
                     "componentId": "2996:842",
                     "overrides": [],
                     "children": [
@@ -117679,9 +117894,12 @@
                     "name": "Side panel/list/header ",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "table instance#3263:1"
+                    },
                     "componentId": "3008:886",
                     "componentProperties": {
-                      "Icon instance#3008:11": {
+                      "chevron instance#3008:11": {
                         "value": "3008:858",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
@@ -117704,7 +117922,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "Icon instance#3008:11"
+                          "mainComponent": "chevron instance#3008:11"
                         },
                         "componentId": "3008:858",
                         "overrides": [],
@@ -117742,13 +117960,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10862.7705078125,
-                              "y": 803.228759765625,
+                              "y": 804.978271484375,
                               "width": 6.4562506675720215,
                               "height": 9.99687385559082
                             },
                             "absoluteRenderBounds": {
                               "x": 10862.7705078125,
-                              "y": 803.228759765625,
+                              "y": 804.978271484375,
                               "width": 6.4560546875,
                               "height": 9.99688720703125
                             },
@@ -117816,13 +118034,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 10854,
-                          "y": 795.9990844726562,
+                          "y": 797.7485961914062,
                           "width": 24,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 10854,
-                          "y": 795.9990844726562,
+                          "y": 797.7485961914062,
                           "width": 24,
                           "height": 24
                         },
@@ -117839,7 +118057,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -117906,13 +118124,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10887,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 87,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10887.3203125,
-                              "y": 801.2100219726562,
+                              "y": 802.9595336914062,
                               "width": 85.625,
                               "height": 11.9453125
                             },
@@ -117994,13 +118212,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10978,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 7,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10978.8984375,
-                              "y": 807.2334594726562,
+                              "y": 808.9829711914062,
                               "width": 4.4140625,
                               "height": 1.765625
                             },
@@ -118085,13 +118303,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10989,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10989.5546875,
-                              "y": 801.4600219726562,
+                              "y": 803.2095336914062,
                               "width": 26.5654296875,
                               "height": 11.6953125
                             },
@@ -118173,13 +118391,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11021,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11021.9765625,
-                              "y": 800.3584594726562,
+                              "y": 802.1079711914062,
                               "width": 4.3046875,
                               "height": 16.203125
                             },
@@ -118280,13 +118498,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 11030.3330078125,
-                                  "y": 801.665771484375,
+                                  "y": 803.415283203125,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 11031,
-                                  "y": 801.665771484375,
+                                  "y": 803.415283203125,
                                   "width": 4,
                                   "height": 12.66668701171875
                                 },
@@ -118359,13 +118577,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11031,
-                              "y": 799.9990844726562,
+                              "y": 801.7485961914062,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 11031,
-                              "y": 799.9990844726562,
+                              "y": 801.7485961914062,
                               "width": 4,
                               "height": 16
                             },
@@ -118423,13 +118641,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11039,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11040.3125,
-                              "y": 801.4600219726562,
+                              "y": 803.2095336914062,
                               "width": 25.8076171875,
                               "height": 11.6953125
                             },
@@ -118530,13 +118748,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 11070.3330078125,
-                                  "y": 801.665771484375,
+                                  "y": 803.415283203125,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 11071,
-                                  "y": 801.665771484375,
+                                  "y": 803.415283203125,
                                   "width": 4,
                                   "height": 12.66668701171875
                                 },
@@ -118609,13 +118827,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11071,
-                              "y": 799.9990844726562,
+                              "y": 801.7485961914062,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 11071,
-                              "y": 799.9990844726562,
+                              "y": 801.7485961914062,
                               "width": 4,
                               "height": 16
                             },
@@ -118673,13 +118891,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11079,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11080.3125,
-                              "y": 801.4678344726562,
+                              "y": 803.2173461914062,
                               "width": 25.7998046875,
                               "height": 11.6875
                             },
@@ -118761,13 +118979,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11111,
-                              "y": 795.9990844726562,
+                              "y": 797.7485961914062,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11111.3125,
-                              "y": 800.3584594726562,
+                              "y": 802.1079711914062,
                               "width": 4.4296875,
                               "height": 16.203125
                             },
@@ -118853,13 +119071,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 10882,
-                          "y": 795.9990844726562,
+                          "y": 797.7485961914062,
                           "width": 240,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 10882,
-                          "y": 795.9990844726562,
+                          "y": 797.7485961914062,
                           "width": 240,
                           "height": 24
                         },
@@ -118876,7 +119094,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -118916,7 +119134,19 @@
                         }
                       }
                     ],
-                    "strokes": [],
+                    "strokes": [
+                      {
+                        "opacity": 0.05999999865889549,
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0,
+                          "a": 1
+                        }
+                      }
+                    ],
                     "strokeWeight": 1,
                     "individualStrokeWeights": {
                       "top": 1,
@@ -118943,22 +119173,27 @@
                     "layoutWrap": "NO_WRAP",
                     "fillGeometry": [
                       {
-                        "path": "M0 0L353 0L353 48L0 48L0 0Z",
+                        "path": "M0 0L353 0L353 51.499L0 51.499L0 0Z",
                         "windingRule": "NONZERO"
                       }
                     ],
-                    "strokeGeometry": [],
+                    "strokeGeometry": [
+                      {
+                        "path": "M0 1L353 1L353 -1L0 -1L0 1Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
                     "absoluteBoundingBox": {
                       "x": 10846,
                       "y": 783.9990844726562,
                       "width": 353,
-                      "height": 48
+                      "height": 51.49897384643555
                     },
                     "absoluteRenderBounds": {
                       "x": 10846,
-                      "y": 781.9990844726562,
+                      "y": 783.9990844726562,
                       "width": 353,
-                      "height": 50
+                      "height": 51.49896240234375
                     },
                     "constraints": {
                       "vertical": "TOP",
@@ -118978,34 +119213,13 @@
                     ],
                     "size": {
                       "x": 353,
-                      "y": 48
+                      "y": 51.49897384643555
                     },
                     "layoutAlign": "STRETCH",
                     "layoutGrow": 0,
                     "layoutSizingHorizontal": "FILL",
                     "layoutSizingVertical": "FIXED",
-                    "effects": [
-                      {
-                        "type": "DROP_SHADOW",
-                        "visible": true,
-                        "color": {
-                          "r": 0.6901960968971252,
-                          "g": 0.7450980544090271,
-                          "b": 0.772549033164978,
-                          "a": 1
-                        },
-                        "blendMode": "NORMAL",
-                        "offset": {
-                          "x": 0,
-                          "y": 1
-                        },
-                        "radius": 3,
-                        "showShadowBehindNode": false
-                      }
-                    ],
-                    "styles": {
-                      "effect": "2529:746"
-                    }
+                    "effects": []
                   }
                 ],
                 "blendMode": "PASS_THROUGH",
@@ -119028,7 +119242,7 @@
                 "layoutWrap": "NO_WRAP",
                 "fillGeometry": [
                   {
-                    "path": "M0 2.00001C0 0.895437 0.895431 0 2 0L351 0C352.105 0 353 0.895431 353 2L353 419C353 420.105 352.105 421 351 421L2 421C0.895429 421 0 420.105 0 419L0 2.00001Z",
+                    "path": "M0 2.00001C0 0.895436 0.895431 0 2 0L351 0C352.105 0 353 0.89543 353 2L353 422.499C353 423.604 352.105 424.499 351 424.499L2 424.499C0.895429 424.499 0 423.604 0 422.499L0 2.00001Z",
                     "windingRule": "NONZERO"
                   }
                 ],
@@ -119037,13 +119251,13 @@
                   "x": 10846,
                   "y": 410.99908447265625,
                   "width": 353,
-                  "height": 421
+                  "height": 424.49896240234375
                 },
                 "absoluteRenderBounds": {
-                  "x": 10842,
+                  "x": 10843,
                   "y": 408.99908447265625,
-                  "width": 361,
-                  "height": 430
+                  "width": 359,
+                  "height": 430.49896240234375
                 },
                 "constraints": {
                   "vertical": "TOP",
@@ -119063,7 +119277,7 @@
                 ],
                 "size": {
                   "x": 353,
-                  "y": 421
+                  "y": 424.49896240234375
                 },
                 "layoutSizingHorizontal": "FIXED",
                 "layoutSizingVertical": "HUG",
@@ -119075,34 +119289,20 @@
                       "r": 0.6901960968971252,
                       "g": 0.7450980544090271,
                       "b": 0.772549033164978,
-                      "a": 0.800000011920929
+                      "a": 1
                     },
                     "blendMode": "NORMAL",
                     "offset": {
                       "x": 0,
-                      "y": 3
+                      "y": 1
                     },
-                    "radius": 4,
-                    "showShadowBehindNode": false
-                  },
-                  {
-                    "type": "DROP_SHADOW",
-                    "visible": true,
-                    "color": {
-                      "r": 0,
-                      "g": 0,
-                      "b": 0,
-                      "a": 0.11999999731779099
-                    },
-                    "blendMode": "NORMAL",
-                    "offset": {
-                      "x": 0,
-                      "y": 0
-                    },
-                    "radius": 2,
+                    "radius": 3,
                     "showShadowBehindNode": false
                   }
-                ]
+                ],
+                "styles": {
+                  "effect": "2529:746"
+                }
               },
               {
                 "id": "3134:2950",
@@ -127717,6 +127917,22 @@
                 "type": "INSTANCE",
                 "scrollBehavior": "SCROLLS",
                 "componentId": "3009:923",
+                "componentProperties": {
+                  "tabs visible#3261:0": {
+                    "value": true,
+                    "type": "BOOLEAN"
+                  },
+                  "table instance#3263:1": {
+                    "value": "3008:886",
+                    "type": "INSTANCE_SWAP",
+                    "preferredValues": []
+                  },
+                  "details instance#3263:2": {
+                    "value": "2996:842",
+                    "type": "INSTANCE_SWAP",
+                    "preferredValues": []
+                  }
+                },
                 "overrides": [
                   {
                     "id": "3200:3723",
@@ -127745,10 +127961,13 @@
                     "name": "Side panel/tabs",
                     "type": "FRAME",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "visible": "tabs visible#3261:0"
+                    },
                     "children": [
                       {
                         "id": "I3200:3723;2994:647",
-                        "name": "Side panel/tabs",
+                        "name": "left tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:632",
@@ -127971,14 +128190,14 @@
                           "y": 36
                         },
                         "layoutAlign": "INHERIT",
-                        "layoutGrow": 0,
-                        "layoutSizingHorizontal": "FIXED",
+                        "layoutGrow": 1,
+                        "layoutSizingHorizontal": "FILL",
                         "layoutSizingVertical": "FIXED",
                         "effects": []
                       },
                       {
                         "id": "I3200:3723;2994:649",
-                        "name": "Side panel/tabs",
+                        "name": "right tab",
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentId": "2994:643",
@@ -128275,17 +128494,17 @@
                     "scrollBehavior": "SCROLLS",
                     "componentId": "2685:1124",
                     "componentProperties": {
-                      "header instance#2944:0": {
+                      "header instance#3263:4": {
                         "value": "2935:1029",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
                           {
                             "type": "COMPONENT",
-                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
+                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
                           },
                           {
                             "type": "COMPONENT",
-                            "key": "150626bd960d0894dfa091010a7f94d22d1d769e"
+                            "key": "90dd3f146744b5060efd27d3b2c9c8e0f1b71fa6"
                           }
                         ]
                       },
@@ -128316,7 +128535,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "header instance#2944:0"
+                          "mainComponent": "header instance#3263:4"
                         },
                         "componentId": "2935:1029",
                         "componentProperties": {
@@ -129177,11 +129396,11 @@
                         },
                         "componentId": "2685:1116",
                         "componentProperties": {
-                          "Exchange tag visible#2685:7": {
+                          "actor visible#2685:7": {
                             "value": true,
                             "type": "BOOLEAN"
                           },
-                          "Other tag visible#2685:8": {
+                          "tags visible#2685:8": {
                             "value": true,
                             "type": "BOOLEAN"
                           }
@@ -129190,11 +129409,11 @@
                         "children": [
                           {
                             "id": "I3200:3723;2994:652;2685:1122;2685:1105",
-                            "name": "actor label",
+                            "name": "actor",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Exchange tag visible#2685:7"
+                              "visible": "actor visible#2685:7"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -129226,7 +129445,7 @@
                             "children": [
                               {
                                 "id": "I3200:3723;2994:652;2685:1122;2685:1105;2685:1017",
-                                "name": "Icons/Binance large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -129378,7 +129597,7 @@
                               },
                               {
                                 "id": "I3200:3723;2994:652;2685:1122;2685:1105;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -129528,11 +129747,11 @@
                           },
                           {
                             "id": "I3200:3723;2994:652;2685:1122;2685:1110",
-                            "name": "tags label",
+                            "name": "tags",
                             "type": "INSTANCE",
                             "scrollBehavior": "SCROLLS",
                             "componentPropertyReferences": {
-                              "visible": "Other tag visible#2685:8"
+                              "visible": "tags visible#2685:8"
                             },
                             "componentId": "2685:1020",
                             "componentProperties": {
@@ -129564,7 +129783,7 @@
                             "children": [
                               {
                                 "id": "I3200:3723;2994:652;2685:1122;2685:1110;2685:1017",
-                                "name": "Icons/Tag large",
+                                "name": "icon",
                                 "type": "INSTANCE",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -129718,7 +129937,7 @@
                               },
                               {
                                 "id": "I3200:3723;2994:652;2685:1122;2685:1110;2685:1018",
-                                "name": "Exchange label",
+                                "name": "label",
                                 "type": "TEXT",
                                 "scrollBehavior": "SCROLLS",
                                 "componentPropertyReferences": {
@@ -130182,6 +130401,9 @@
                     "name": "Side Panel/details",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "details instance#3263:2"
+                    },
                     "componentId": "2996:842",
                     "overrides": [],
                     "children": [
@@ -133416,9 +133638,12 @@
                     "name": "Side panel/list/header ",
                     "type": "INSTANCE",
                     "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "mainComponent": "table instance#3263:1"
+                    },
                     "componentId": "3008:886",
                     "componentProperties": {
-                      "Icon instance#3008:11": {
+                      "chevron instance#3008:11": {
                         "value": "3008:858",
                         "type": "INSTANCE_SWAP",
                         "preferredValues": [
@@ -133441,7 +133666,7 @@
                         "type": "INSTANCE",
                         "scrollBehavior": "SCROLLS",
                         "componentPropertyReferences": {
-                          "mainComponent": "Icon instance#3008:11"
+                          "mainComponent": "chevron instance#3008:11"
                         },
                         "componentId": "3008:858",
                         "overrides": [],
@@ -133479,13 +133704,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10862.7705078125,
-                              "y": 1962.228759765625,
+                              "y": 1963.978271484375,
                               "width": 6.4562506675720215,
                               "height": 9.99687385559082
                             },
                             "absoluteRenderBounds": {
                               "x": 10862.7705078125,
-                              "y": 1962.228759765625,
+                              "y": 1963.978271484375,
                               "width": 6.4560546875,
                               "height": 9.996826171875
                             },
@@ -133553,13 +133778,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 10854,
-                          "y": 1954.9990234375,
+                          "y": 1956.74853515625,
                           "width": 24,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 10854,
-                          "y": 1954.9990234375,
+                          "y": 1956.74853515625,
                           "width": 24,
                           "height": 24
                         },
@@ -133576,7 +133801,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -133643,13 +133868,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10887,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 87,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10887.3203125,
-                              "y": 1960.2099609375,
+                              "y": 1961.95947265625,
                               "width": 85.625,
                               "height": 11.9453125
                             },
@@ -133731,13 +133956,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10978,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 7,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10978.8984375,
-                              "y": 1966.2333984375,
+                              "y": 1967.98291015625,
                               "width": 4.4140625,
                               "height": 1.765625
                             },
@@ -133822,13 +134047,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 10989,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 10989.5546875,
-                              "y": 1960.4599609375,
+                              "y": 1962.20947265625,
                               "width": 26.5654296875,
                               "height": 11.6953125
                             },
@@ -133910,13 +134135,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11021,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11021.9765625,
-                              "y": 1959.3583984375,
+                              "y": 1961.10791015625,
                               "width": 4.3046875,
                               "height": 16.203125
                             },
@@ -134017,13 +134242,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 11030.3330078125,
-                                  "y": 1960.6656494140625,
+                                  "y": 1962.4151611328125,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 11031,
-                                  "y": 1960.6656494140625,
+                                  "y": 1962.4151611328125,
                                   "width": 4,
                                   "height": 12.6666259765625
                                 },
@@ -134096,13 +134321,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11031,
-                              "y": 1958.9990234375,
+                              "y": 1960.74853515625,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 11031,
-                              "y": 1958.9990234375,
+                              "y": 1960.74853515625,
                               "width": 4,
                               "height": 16
                             },
@@ -134160,13 +134385,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11039,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11040.3125,
-                              "y": 1960.4599609375,
+                              "y": 1962.20947265625,
                               "width": 25.8076171875,
                               "height": 11.6953125
                             },
@@ -134267,13 +134492,13 @@
                                 },
                                 "absoluteBoundingBox": {
                                   "x": 11070.3330078125,
-                                  "y": 1960.6656494140625,
+                                  "y": 1962.4151611328125,
                                   "width": 5.333333492279053,
                                   "height": 12.666666984558105
                                 },
                                 "absoluteRenderBounds": {
                                   "x": 11071,
-                                  "y": 1960.6656494140625,
+                                  "y": 1962.4151611328125,
                                   "width": 4,
                                   "height": 12.6666259765625
                                 },
@@ -134346,13 +134571,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11071,
-                              "y": 1958.9990234375,
+                              "y": 1960.74853515625,
                               "width": 4,
                               "height": 16
                             },
                             "absoluteRenderBounds": {
                               "x": 11071,
-                              "y": 1958.9990234375,
+                              "y": 1960.74853515625,
                               "width": 4,
                               "height": 16
                             },
@@ -134410,13 +134635,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11079,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 28,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11080.3125,
-                              "y": 1960.4677734375,
+                              "y": 1962.21728515625,
                               "width": 25.7998046875,
                               "height": 11.6875
                             },
@@ -134498,13 +134723,13 @@
                             "strokeGeometry": [],
                             "absoluteBoundingBox": {
                               "x": 11111,
-                              "y": 1954.9990234375,
+                              "y": 1956.74853515625,
                               "width": 6,
                               "height": 24
                             },
                             "absoluteRenderBounds": {
                               "x": 11111.3125,
-                              "y": 1959.3583984375,
+                              "y": 1961.10791015625,
                               "width": 4.4296875,
                               "height": 16.203125
                             },
@@ -134590,13 +134815,13 @@
                         "strokeGeometry": [],
                         "absoluteBoundingBox": {
                           "x": 10882,
-                          "y": 1954.9990234375,
+                          "y": 1956.74853515625,
                           "width": 240,
                           "height": 24
                         },
                         "absoluteRenderBounds": {
                           "x": 10882,
-                          "y": 1954.9990234375,
+                          "y": 1956.74853515625,
                           "width": 240,
                           "height": 24
                         },
@@ -134613,7 +134838,7 @@
                           [
                             0,
                             1,
-                            12
+                            13.749486923217773
                           ]
                         ],
                         "size": {
@@ -134653,7 +134878,19 @@
                         }
                       }
                     ],
-                    "strokes": [],
+                    "strokes": [
+                      {
+                        "opacity": 0.05999999865889549,
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0,
+                          "g": 0,
+                          "b": 0,
+                          "a": 1
+                        }
+                      }
+                    ],
                     "strokeWeight": 1,
                     "individualStrokeWeights": {
                       "top": 1,
@@ -134680,22 +134917,27 @@
                     "layoutWrap": "NO_WRAP",
                     "fillGeometry": [
                       {
-                        "path": "M0 0L353 0L353 48L0 48L0 0Z",
+                        "path": "M0 0L353 0L353 51.499L0 51.499L0 0Z",
                         "windingRule": "NONZERO"
                       }
                     ],
-                    "strokeGeometry": [],
+                    "strokeGeometry": [
+                      {
+                        "path": "M0 1L353 1L353 -1L0 -1L0 1Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
                     "absoluteBoundingBox": {
                       "x": 10846,
                       "y": 1942.9990234375,
                       "width": 353,
-                      "height": 48
+                      "height": 51.49897384643555
                     },
                     "absoluteRenderBounds": {
                       "x": 10846,
-                      "y": 1940.9990234375,
+                      "y": 1942.9990234375,
                       "width": 353,
-                      "height": 50
+                      "height": 51.49896240234375
                     },
                     "constraints": {
                       "vertical": "TOP",
@@ -134715,34 +134957,13 @@
                     ],
                     "size": {
                       "x": 353,
-                      "y": 48
+                      "y": 51.49897384643555
                     },
                     "layoutAlign": "STRETCH",
                     "layoutGrow": 0,
                     "layoutSizingHorizontal": "FILL",
                     "layoutSizingVertical": "FIXED",
-                    "effects": [
-                      {
-                        "type": "DROP_SHADOW",
-                        "visible": true,
-                        "color": {
-                          "r": 0.6901960968971252,
-                          "g": 0.7450980544090271,
-                          "b": 0.772549033164978,
-                          "a": 1
-                        },
-                        "blendMode": "NORMAL",
-                        "offset": {
-                          "x": 0,
-                          "y": 1
-                        },
-                        "radius": 3,
-                        "showShadowBehindNode": false
-                      }
-                    ],
-                    "styles": {
-                      "effect": "2529:746"
-                    }
+                    "effects": []
                   }
                 ],
                 "blendMode": "PASS_THROUGH",
@@ -134765,7 +134986,7 @@
                 "layoutWrap": "NO_WRAP",
                 "fillGeometry": [
                   {
-                    "path": "M0 2.00001C0 0.895437 0.895431 0 2 0L351 0C352.105 0 353 0.895431 353 2L353 419C353 420.105 352.105 421 351 421L2 421C0.895429 421 0 420.105 0 419L0 2.00001Z",
+                    "path": "M0 2.00001C0 0.895436 0.895431 0 2 0L351 0C352.105 0 353 0.89543 353 2L353 422.499C353 423.604 352.105 424.499 351 424.499L2 424.499C0.895429 424.499 0 423.604 0 422.499L0 2.00001Z",
                     "windingRule": "NONZERO"
                   }
                 ],
@@ -134774,13 +134995,13 @@
                   "x": 10846,
                   "y": 1569.9990234375,
                   "width": 353,
-                  "height": 421
+                  "height": 424.49896240234375
                 },
                 "absoluteRenderBounds": {
-                  "x": 10842,
+                  "x": 10843,
                   "y": 1567.9990234375,
-                  "width": 361,
-                  "height": 430
+                  "width": 359,
+                  "height": 430.4990234375
                 },
                 "constraints": {
                   "vertical": "TOP",
@@ -134800,7 +135021,7 @@
                 ],
                 "size": {
                   "x": 353,
-                  "y": 421
+                  "y": 424.49896240234375
                 },
                 "layoutSizingHorizontal": "FIXED",
                 "layoutSizingVertical": "HUG",
@@ -134812,34 +135033,20 @@
                       "r": 0.6901960968971252,
                       "g": 0.7450980544090271,
                       "b": 0.772549033164978,
-                      "a": 0.800000011920929
+                      "a": 1
                     },
                     "blendMode": "NORMAL",
                     "offset": {
                       "x": 0,
-                      "y": 3
+                      "y": 1
                     },
-                    "radius": 4,
-                    "showShadowBehindNode": false
-                  },
-                  {
-                    "type": "DROP_SHADOW",
-                    "visible": true,
-                    "color": {
-                      "r": 0,
-                      "g": 0,
-                      "b": 0,
-                      "a": 0.11999999731779099
-                    },
-                    "blendMode": "NORMAL",
-                    "offset": {
-                      "x": 0,
-                      "y": 0
-                    },
-                    "radius": 2,
+                    "radius": 3,
                     "showShadowBehindNode": false
                   }
-                ]
+                ],
+                "styles": {
+                  "effect": "2529:746"
+                }
               },
               {
                 "id": "3200:3724",
@@ -180292,8 +180499,8 @@
                           {
                             "id": "I2574:3655;902:2576",
                             "overriddenFields": [
-                              "strokes",
                               "inheritFillStyleId",
+                              "strokes",
                               "fills"
                             ]
                           },
@@ -184081,11 +184288,11 @@
                     "id": "I2648:4500;2515:162",
                     "overriddenFields": [
                       "topLeftRadius",
+                      "bottomRightRadius",
+                      "inheritFillStyleId",
+                      "topRightRadius",
                       "bottomLeftRadius",
                       "opacity",
-                      "bottomRightRadius",
-                      "topRightRadius",
-                      "inheritFillStyleId",
                       "strokes"
                     ]
                   }
@@ -206607,11 +206814,11 @@
                 "id": "I2648:4779;2515:162",
                 "overriddenFields": [
                   "topLeftRadius",
+                  "bottomRightRadius",
+                  "inheritFillStyleId",
+                  "topRightRadius",
                   "bottomLeftRadius",
                   "opacity",
-                  "bottomRightRadius",
-                  "topRightRadius",
-                  "inheritFillStyleId",
                   "strokes"
                 ]
               }
@@ -222487,9 +222694,9 @@
     }
   },
   "name": "Iknaio team library",
-  "lastModified": "2024-09-03T11:40:32Z",
-  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/2e7ab828-b989-43c0-8b58-8ed9ef008981?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCQSQOB235%2F20240901%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240901T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=aba251c9e8e7475e3d5f294016f478d004b6f8b0b8e29a50dfa269cc63812d30",
-  "version": "6551665969",
+  "lastModified": "2024-09-04T09:31:34Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/f2bc6aa3-08e0-40dd-9ee9-654fe6504b7f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWCQSQOB235%2F20240901%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20240901T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=be4d589a558e6f868702d9ee9334616679c01e28e6bf619916189d18583fa60d",
+  "version": "6559399447",
   "role": "viewer",
   "editorType": "figma",
   "linkAccess": "inherit"
