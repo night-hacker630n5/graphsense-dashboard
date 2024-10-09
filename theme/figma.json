@@ -299234,7 +299234,7 @@
                 ],
                 "cornerRadius": 2.0,
                 "cornerSmoothing": 0.0,
-                "strokeWeight": 0.50,
+                "strokeWeight": 1.0,
                 "strokeAlign": "INSIDE",
                 "backgroundColor": {
                   "r": 0.0,
@@ -299263,7 +299263,7 @@
                 ],
                 "strokeGeometry": [
                   {
-                    "path": "M2 0.5L67 0.5L67 -0.5L2 -0.5L2 0.5ZM68.5 2L68.5 16L69.5 16L69.5 2L68.5 2ZM67 17.5L2 17.5L2 18.5L67 18.5L67 17.5ZM0.5 16L0.5 2L-0.5 2L-0.5 16L0.5 16ZM2 17.5C1.17157 17.5 0.5 16.8284 0.5 16L-0.5 16C-0.5 17.3807 0.619288 18.5 2 18.5L2 17.5ZM68.5 16C68.5 16.8284 67.8284 17.5 67 17.5L67 18.5C68.3807 18.5 69.5 17.3807 69.5 16L68.5 16ZM67 0.5C67.8284 0.5 68.5 1.17157 68.5 2L69.5 2C69.5 0.619288 68.3807 -0.5 67 -0.5L67 0.5ZM2 -0.5C0.619288 -0.5 -0.5 0.619288 -0.5 2L0.5 2C0.5 1.17157 1.17157 0.5 2 0.5L2 -0.5Z",
+                    "path": "M2 1L67 1L67 -1L2 -1L2 1ZM68 2L68 16L70 16L70 2L68 2ZM67 17L2 17L2 19L67 19L67 17ZM1 16L1 2L-1 2L-1 16L1 16ZM2 17C1.44772 17 1 16.5523 1 16L-1 16C-1 17.6569 0.343145 19 2 19L2 17ZM68 16C68 16.5523 67.5523 17 67 17L67 19C68.6569 19 70 17.6569 70 16L68 16ZM67 1C67.5523 1 68 1.44771 68 2L70 2C70 0.343146 68.6569 -1 67 -1L67 1ZM2 -1C0.343146 -1 -1 0.343146 -1 2L1 2C1 1.44772 1.44772 1 2 1L2 -1Z",
                     "windingRule": "NONZERO"
                   }
                 ],
@@ -299301,6 +299301,250 @@
                 },
                 "layoutSizingHorizontal": "HUG",
                 "layoutSizingVertical": "HUG",
+                "effects": [],
+                "interactions": []
+              },
+              {
+                "id": "3915:7520",
+                "name": "Annotation label 2",
+                "type": "COMPONENT",
+                "scrollBehavior": "SCROLLS",
+                "componentPropertyDefinitions": {
+                  "Label text#3915:2": {
+                    "type": "TEXT",
+                    "defaultValue": "Placeholder"
+                  }
+                },
+                "boundVariables": {
+                  "paddingLeft": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:3459:3113"
+                  },
+                  "paddingTop": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:3525:3505"
+                  },
+                  "paddingRight": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:3459:3113"
+                  },
+                  "paddingBottom": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:3525:3505"
+                  }
+                },
+                "children": [
+                  {
+                    "id": "3915:7518",
+                    "name": "label",
+                    "type": "TEXT",
+                    "scrollBehavior": "SCROLLS",
+                    "componentPropertyReferences": {
+                      "characters": "Label text#3915:2"
+                    },
+                    "blendMode": "PASS_THROUGH",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.20000000298023224,
+                          "g": 0.20000000298023224,
+                          "b": 0.20000000298023224,
+                          "a": 1.0
+                        }
+                      }
+                    ],
+                    "fillGeometry": [],
+                    "strokes": [],
+                    "strokeWeight": 1.0,
+                    "strokeAlign": "CENTER",
+                    "strokeGeometry": [],
+                    "styles": {
+                      "fill": "2337:3",
+                      "text": "2411:20"
+                    },
+                    "absoluteBoundingBox": {
+                      "x": 1417.7515869140625,
+                      "y": 536.0,
+                      "width": 61.0,
+                      "height": 14.0
+                    },
+                    "absoluteRenderBounds": {
+                      "x": 1418.8245849609375,
+                      "y": 538.0,
+                      "width": 59.668457031250,
+                      "height": 9.11718750
+                    },
+                    "constraints": {
+                      "vertical": "TOP",
+                      "horizontal": "LEFT"
+                    },
+                    "relativeTransform": [
+                      [
+                        1.0,
+                        0.0,
+                        4.4183530807495117
+                      ],
+                      [
+                        0.0,
+                        1.0,
+                        2.0
+                      ]
+                    ],
+                    "size": {
+                      "x": 61.0,
+                      "y": 14.0
+                    },
+                    "characters": "Placeholder",
+                    "style": {
+                      "fontFamily": "Roboto",
+                      "fontPostScriptName": null,
+                      "fontWeight": 400,
+                      "textAutoResize": "WIDTH_AND_HEIGHT",
+                      "fontSize": 12.0,
+                      "textAlignHorizontal": "CENTER",
+                      "textAlignVertical": "TOP",
+                      "letterSpacing": -0.23999999999999999,
+                      "lineHeightPx": 14.06250,
+                      "lineHeightPercent": 100.0,
+                      "lineHeightUnit": "INTRINSIC_%"
+                    },
+                    "layoutVersion": 4,
+                    "characterStyleOverrides": [],
+                    "styleOverrideTable": {},
+                    "lineTypes": [
+                      "NONE"
+                    ],
+                    "lineIndentations": [
+                      0
+                    ],
+                    "effects": [],
+                    "interactions": []
+                  },
+                  {
+                    "id": "3915:7519",
+                    "name": "Rectangle 186",
+                    "type": "RECTANGLE",
+                    "scrollBehavior": "SCROLLS",
+                    "blendMode": "PASS_THROUGH",
+                    "fills": [],
+                    "fillGeometry": [
+                      {
+                        "path": "M0 2C0 0.89543 0.895431 0 2 0L67 0C68.1046 0 69 0.895431 69 2L69 16C69 17.1046 68.1046 18 67 18L2 18C0.89543 18 0 17.1046 0 16L0 2Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
+                    "strokes": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.20000000298023224,
+                          "g": 0.20000000298023224,
+                          "b": 0.20000000298023224,
+                          "a": 1.0
+                        }
+                      }
+                    ],
+                    "strokeWeight": 1.0,
+                    "strokeAlign": "INSIDE",
+                    "strokeGeometry": [
+                      {
+                        "path": "M2 1L67 1L67 -1L2 -1L2 1ZM68 2L68 16L70 16L70 2L68 2ZM67 17L2 17L2 19L67 19L67 17ZM1 16L1 2L-1 2L-1 16L1 16ZM2 17C1.44772 17 1 16.5523 1 16L-1 16C-1 17.6569 0.343145 19 2 19L2 17ZM68 16C68 16.5523 67.5523 17 67 17L67 19C68.6569 19 70 17.6569 70 16L68 16ZM67 1C67.5523 1 68 1.44771 68 2L70 2C70 0.343146 68.6569 -1 67 -1L67 1ZM2 -1C0.343146 -1 -1 0.343146 -1 2L1 2C1 1.44772 1.44772 1 2 1L2 -1Z",
+                        "windingRule": "NONZERO"
+                      }
+                    ],
+                    "styles": {
+                      "stroke": "2337:3"
+                    },
+                    "cornerRadius": 2.0,
+                    "cornerSmoothing": 0.0,
+                    "absoluteBoundingBox": {
+                      "x": 1413.7515869140625,
+                      "y": 534.0,
+                      "width": 69.0,
+                      "height": 18.0
+                    },
+                    "absoluteRenderBounds": {
+                      "x": 1413.7515869140625,
+                      "y": 534.0,
+                      "width": 69.0,
+                      "height": 18.0
+                    },
+                    "constraints": {
+                      "vertical": "TOP",
+                      "horizontal": "LEFT"
+                    },
+                    "relativeTransform": [
+                      [
+                        1.0,
+                        0.0,
+                        0.41835355758666992
+                      ],
+                      [
+                        0.0,
+                        1.0,
+                        0.0
+                      ]
+                    ],
+                    "size": {
+                      "x": 69.0,
+                      "y": 18.0
+                    },
+                    "effects": [],
+                    "interactions": []
+                  }
+                ],
+                "blendMode": "PASS_THROUGH",
+                "clipsContent": false,
+                "background": [],
+                "fills": [],
+                "strokes": [],
+                "cornerRadius": 2.0,
+                "cornerSmoothing": 0.0,
+                "strokeWeight": 1.0,
+                "strokeAlign": "INSIDE",
+                "backgroundColor": {
+                  "r": 0.0,
+                  "g": 0.0,
+                  "b": 0.0,
+                  "a": 0.0
+                },
+                "fillGeometry": [],
+                "strokeGeometry": [],
+                "absoluteBoundingBox": {
+                  "x": 1413.3332519531250,
+                  "y": 534.0,
+                  "width": 70.0,
+                  "height": 18.0
+                },
+                "absoluteRenderBounds": {
+                  "x": 1413.3332519531250,
+                  "y": 534.0,
+                  "width": 70.0,
+                  "height": 18.0
+                },
+                "constraints": {
+                  "vertical": "TOP",
+                  "horizontal": "CENTER"
+                },
+                "relativeTransform": [
+                  [
+                    1.0,
+                    0.0,
+                    169.33329772949219
+                  ],
+                  [
+                    0.0,
+                    1.0,
+                    461.0
+                  ]
+                ],
+                "size": {
+                  "x": 70.0,
+                  "y": 18.0
+                },
                 "effects": [],
                 "interactions": []
               },
@@ -565012,6 +565256,13 @@
       "remote": false,
       "documentationLinks": []
     },
+    "3915:7520": {
+      "key": "c9ba8e716634386c713c2fffc392e00a32ac32df",
+      "name": "Annotation label 2",
+      "description": "",
+      "remote": false,
+      "documentationLinks": []
+    },
     "3832:4116": {
       "key": "f68185fea66f4530fb00a61d4a6441f1a1b9b93d",
       "name": "Right-click menu",
@@ -566723,9 +566974,9 @@
     }
   },
   "name": "Iknaio team library",
-  "lastModified": "2024-10-09T13:20:40Z",
-  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/bd1cebe3-698a-4594-99e5-73ce87af74c7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWC53Q6MJUH%2F20241006%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20241006T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=64eb9fb5e86e16eb0cb0958728900ba7cbef9fa0d7acb176a875ad0ce8f41f5c",
-  "version": "6812744976",
+  "lastModified": "2024-10-09T14:18:43Z",
+  "thumbnailUrl": "https://s3-alpha.figma.com/thumbnails/51829e0b-80e3-4097-adc0-a2f4bff0b3a9?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQ4GOSFWC53Q6MJUH%2F20241006%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20241006T120000Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8cd6366f78e912a1df8168563e696271e6df305b22ae666eb477ff6189c22dbe",
+  "version": "6813323039",
   "role": "viewer",
   "editorType": "figma",
   "linkAccess": "inherit"
